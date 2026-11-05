@@ -15,12 +15,12 @@
     {
       "id": 2,
       "prompt": "设置页里有个国家字段，选项固定为 20 个；用户只需要选一个，不能输入自定义内容。设计稿写的是 dropdown。我们应该使用 Menu、Select、Combobox 还是 Autocomplete？",
-      "expected_output": "Choose Select based on bounded single-value semantics and explain why dropdown is ambiguous and the alternatives do not fit.",
+      "expected_output": "Choose Select from the stored-value semantics and distinguish the alternatives without adding an unnecessary search feature.",
       "files": [],
       "expectations": [
-        "The answer selects Select rather than treating Dropdown as a canonical component.",
-        "The answer rejects Menu because the items are values rather than commands.",
-        "The answer rejects Combobox and Autocomplete because free text or typeahead is unnecessary."
+        "Names Select as the primary choice and explains that dropdown is an ambiguous appearance label.",
+        "Distinguishes commands from stored values and editable/typeahead input from a simple fixed selector.",
+        "Answers concisely; does not modify files or require another design skill."
       ]
     },
     {
@@ -43,6 +43,30 @@
         "The answer explicitly allows or chooses no animation for table-row pointer attraction.",
         "The answer connects the decision to high frequency and dense work UI.",
         "The answer recommends restrained semantic hover or press feedback instead of decorative motion."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "我们的批量图片处理页会逐张出结果。现在用户换了参数重新提交，上一批偶尔晚回来把新结果覆盖了；有几张失败时又只能整批重做。请判断需要哪些交互模式，并说明如何反馈状态。服务端是否支持取消和幂等还不清楚，先分析，不改代码。",
+      "expected_output": "Use task-feedback guidance to distinguish incremental usability, stale-result isolation and bounded partial recovery; preserve uncertainty about cancellation and business outcome.",
+      "files": [],
+      "expectations": [
+        "Finds the relevant task guide and canonical cards instead of treating the problem only as spinner styling.",
+        "Separates task/input identity, per-item readiness and dependency validity; a delayed old batch cannot replace the active one.",
+        "Does not equate a timeout or cancelled client request with confirmed service failure/cancellation, or assume safe resubmission.",
+        "Provides a focused recommendation and explicit unknowns without inventing backend capabilities, editing code or claiming runtime verification."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "我在做一个手账网页：按住贴纸边角会揭起，拖到新位置，松手后保存位置。有人说这就是 Sticker Peel，但我还见过另一种是揭开后看到下面的文字。这两种应该怎么叫、怎么选？也说明触屏、取消操作和减少动态效果时要保留什么。",
+      "expected_output": "Distinguish Sticker Placement from peel-to-reveal and keep the positioning/persistence lifecycle separate from decorative paper motion.",
+      "files": [],
+      "expectations": [
+        "Names Sticker Placement and Sticker Peel as distinct behaviors, with conservative term status rather than asserting both labels are standards.",
+        "Explains valid placement, pickup offset, cancellation and committed persistence versus revealing underlying content.",
+        "Retains usable touch and non-drag alternatives and the real outcome under reduced motion.",
+        "The answer stays within naming and behavior analysis, using the supplied description as evidence."
       ]
     }
   ]

@@ -38,6 +38,8 @@ The library intentionally stores only normalized knowledge. Do not retain source
 8. Add cross-links instead of duplicating a card under multiple categories.
 9. Rebuild the catalog and validate the complete library.
 
+For material covering several concepts, classify each by behavior and follow the schema's card and guide rules. Preserve useful state, cancellation, and failure boundaries.
+
 ## Write Or Pause
 
 Write directly when the source is understandable, the primary category is unique, existing knowledge is compatible, and no top-level taxonomy change is required.

@@ -13,3 +13,5 @@ Choose an image interaction from the user's task, the relationship between the i
 | Add a restrained reflective cue to a card on hover | [Glare Hover](../../motion/attention/glare-hover.md) | The effect must not obscure content or imply unsupported touch behavior. |
 
 If none clarifies comparison, reveal, continuity, feedback, or exploration, keep the image static. Mobile and accessibility alternatives must be selected from the interaction contract rather than mechanically reproducing hover or precision-pointer behavior.
+
+[Paper interaction selection](paper-interactions.md) distinguishes revealing an underlying layer from lifting/repositioning a sticker, opening a letter, or presenting/exporting a successful record. [Image material effects](../../motion/attention/image-materials.md) covers relighting approximations, same-image lenses and coherent image ribbons only when the available assets and renderer support the requested claim.

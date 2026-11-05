@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [peel-to-reveal, corner-peel, page-peel, 揭角交互]
 tags: [image, reveal, gesture, direct-manipulation]
 confidence: medium
-last_reviewed: 2026-09-10
+last_reviewed: 2026-11-04
 ---
 
 # Sticker Peel
@@ -52,6 +52,8 @@ Expose the reveal as a named action and state, provide immediate completion unde
 ## Common confusions
 
 Mask reveal changes an aperture through a layer; sticker peel gives the top layer fold, thickness, direction, and a completion threshold.
+
+[Sticker Placement](sticker-placement.md) instead lifts and moves the sticker to a new location; its valid-drop, cancellation and persistence rules are separate from revealing content beneath it.
 
 ## Related patterns
 

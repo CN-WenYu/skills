@@ -11,3 +11,5 @@ Choose a scroll-linked pattern from the content relationship and the user's read
 | Make a navigation transition follow a direct gesture | [Gesture-driven Transition](gesture-driven-transition.md) | Completion and cancellation follow distance, velocity, and platform gesture arbitration. |
 
 Use one primary scroll-linked narrative per section. Keep text and semantic reading order independent of visual pinning, derive progress from measured section bounds, and make reverse scrolling reconstruct the same states in reverse.
+
+Choose [navigation controls](../../components/navigation/README.md) for destinations and panels before selecting a presentation. Use [continuous layouts](continuous-layouts.md) for sticky summaries, linked titles, nonmodal inspectors, calendar entry, primary actions and cover-only paging. Read [cinematic and room navigation](experiential-navigation.md) only for an explicitly exploratory surface; it keeps real links and source/return context independent of scene effects.

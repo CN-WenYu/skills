@@ -43,13 +43,15 @@ Recommend one primary pattern. Include alternatives only when a real ambiguity r
 
 ## Read References On Demand
 
+- Start with [problem-based routing](references/foundations/scenarios.md) when the user describes a task or symptom rather than a term. Follow only the matching family guide and cards.
 - Start with [references/catalog.md](references/catalog.md) for names, aliases, categories, and paths.
 - Read [references/schema.md](references/schema.md) when interpreting term status, confidence, or taxonomy.
+- Read [design context](references/foundations/design-context.md) when whole-surface context, reference interpretation, or responsive diagnosis affects the choice.
 - Read `references/components/` for semantic controls and view structures.
 - Read `references/interactions/` for gestures, selection, navigation, and action workflows.
 - Read `references/motion/` for temporal behavior that can apply across components.
-- Read `references/foundations/` for terminology, motion principles, accessibility, and performance.
-- Read only the relevant file under `references/platforms/` after the target platform is known.
+- Read [terminology](references/foundations/terminology.md), [motion principles](references/foundations/motion-principles.md), or [accessibility and performance](references/foundations/accessibility.md) when those constraints affect the choice.
+- After the target platform is known, read only the relevant note: [iOS](references/platforms/ios.md), [Android](references/platforms/android.md), or [Web](references/platforms/web.md).
 
 Do not load every reference file for a single question.
 

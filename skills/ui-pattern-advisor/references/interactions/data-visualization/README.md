@@ -13,3 +13,5 @@ Choose chart interaction from the user's task and the chart's data structure. Do
 | Move from an aggregate to its details | [Data Drill-down](data-drill-down.md) | Preserve hierarchy, context, and a route back. |
 
 Combine patterns only when the tasks coexist and their gestures, focus, and state do not conflict. For example, a crosshair may drive a tooltip, while brush selection may define the domain shown by a linked detail chart.
+
+Verify coordinate-to-domain mapping after zoom, reverse/empty selections, missing values and differently sampled series. Preserve the units and statistical meaning of filtered/stacked data; hiding a series must not silently change a percentage denominator. Stable datum/series IDs prevent stale detail responses or tooltip labels from crossing objects. Restore parent hierarchy/domain on drill-up, and provide alternatives for small/overlapping targets and hover-only detail.

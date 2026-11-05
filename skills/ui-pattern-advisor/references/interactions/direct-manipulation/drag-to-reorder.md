@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [reorderable-list, sortable-list, 拖动重排]
 tags: [gesture, reorder, list, direct-manipulation]
 confidence: high
-last_reviewed: 2026-09-08
+last_reviewed: 2026-11-04
 ---
 
 # Drag-to-Reorder
@@ -36,6 +36,8 @@ Avoid for very large lists without alternatives, fixed ranking, destructive move
 ## States and behavior
 
 Idle, picked up, dragging, candidate position, dropped, and cancelled states; commit data only on a valid drop and restore it on cancellation.
+
+Keep stable item IDs through varied row heights and autoscroll. Release outside the collection and lost capture must still terminate the operation; failed persistence preserves or restores a coherent order. Repeated callbacks cannot duplicate a moved item. Use the project's [Undo Grouping](../editing/undo-grouping.md) when the committed reorder belongs in edit history.
 
 ## Variants
 
