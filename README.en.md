@@ -39,6 +39,7 @@ Skills install into the current project by default. Add `--global` for a user-le
 | Skill | Purpose |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | Organize project rules into concise entrypoints and on-demand reference documents |
+| [requirements-sync](skills/requirements-sync/SKILL.md) | Initialize requirements maintenance and align confirmed requirements and corrections with architecture and work records |
 
 ### UI and graphics
 
@@ -58,6 +59,10 @@ $decision-review Compare these two caching approaches, focusing on consistency a
 ```
 
 ```text
+$requirements-sync Initialize requirements maintenance using this project's existing docs and synchronize the explicit requirements and corrections from our current conversation.
+```
+
+```text
 $ui-pattern-advisor What is the interaction called when dragging a card changes the list order, and when should I use it?
 ```
 
@@ -69,6 +74,7 @@ Agents with automatic discovery can also select skills from the task. Invocation
 
 ## Dependencies and combinations
 
+- **Requirements sync:** `requirements-sync` works independently, reusing the existing requirement system and project language, defaulting to Chinese when none is established. Initialization adds project entrypoint rules that guide subsequent synchronization when agents load and follow them. Requirements describe effective behavior; implementation progress and verification results belong in the relevant work record. See the [setup reference](skills/requirements-sync/references/project-docs.md) for document structure and examples.
 - **Logo animation:** Supply a logo and app name, or use brand assets from an app project. Raster input requires both `image-to-svg` and `svg-logo-to-lottie`. See the [Lottie export reference](skills/svg-logo-to-lottie/references/lottie-export.md) for runtime setup and export steps.
 - **Image conversion:** Requires Python, VTracer, and an SVG renderer. See the [conversion reference](skills/image-to-svg/references/conversion.md) for setup and supported inputs.
 - **UI knowledge collection:** Use `ui-knowledge-curator` in this source repository to maintain the `ui-pattern-advisor` knowledge library.

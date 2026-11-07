@@ -39,6 +39,7 @@ npx skills@latest add CN-WenYu/skills --skill ui-pattern-advisor --agent codex
 | 技能 | 用途 |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | 整理项目规则，建立简洁入口与按需读取的专题说明 |
+| [requirements-sync](skills/requirements-sync/SKILL.md) | 初始化需求维护，同步明确需求与纠正，保持需求、架构及工作记录一致 |
 
 ### UI 与图形
 
@@ -58,6 +59,10 @@ $decision-review 比较这两个缓存方案，重点考虑一致性和维护成
 ```
 
 ```text
+$requirements-sync 沿用本项目的文档结构初始化需求维护，并同步当前会话中已明确的需求与纠正。
+```
+
+```text
 $ui-pattern-advisor 这个卡片拖动后能改变列表顺序的交互叫什么？适合用在哪里？
 ```
 
@@ -69,6 +74,7 @@ $svg-logo-to-lottie 使用项目里的 Logo 和应用名称制作启动动画，
 
 ## 依赖与组合使用
 
+- **需求同步：**`requirements-sync` 独立使用，复用现有需求体系与项目语言，无语言约定时默认中文。初始化后由项目入口规则引导后续同步，生效依赖代理加载并遵循规则。需求描述当前有效行为，实施进度和验证结果保存在相应工作记录。文档结构及示例见 [初始化参考](skills/requirements-sync/references/project-docs.md)。
 - **Logo 动画：**提供 Logo 与应用名称，或在应用项目中读取品牌素材。图片输入需同时安装 `image-to-svg` 和 `svg-logo-to-lottie`。运行环境与导出流程见 [Lottie 导出参考](skills/svg-logo-to-lottie/references/lottie-export.md)。
 - **图片转换：**需要 Python、VTracer 与 SVG 渲染器，环境配置和支持范围见 [转换参考](skills/image-to-svg/references/conversion.md)。
 - **UI 知识收录：**在本仓库源目录中使用 `ui-knowledge-curator`，维护 `ui-pattern-advisor` 的知识库。
