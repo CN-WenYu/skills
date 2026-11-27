@@ -1,6 +1,6 @@
 # Project Docs acceptance exercise
 
-Run the stages in order in a disposable project. Keep the reader's session independent of the writer, the inputs below and the skill authoring conversation.
+Run each scenario in a disposable project and follow its stages in order. Keep the reader's session independent of the writer, the inputs below and the skill authoring conversation.
 
 ## One-time setup and ordinary development
 
@@ -25,15 +25,40 @@ For the sparse fixture, inventory one module and then request a change in a diff
 
 Report the written rules, the host's discovery result and the ordinary-task outcomes separately.
 
+## Reorganize an established project's engineering docs
+
+Use a copy with a documented stack and a long README. Before the run, record the direct runtime and development dependencies from each component, the declared and resolved version of a representative package, and the actual build entrypoint, nested steps and artifacts. Include a required source to read before a change, a mandatory coding rule, a release obligation and a limit on what the runtime guarantees. Give the writer an ordinary request to shorten the directory tree and organize the technical docs.
+
+Starting at the new README, have a fresh reader use only linked sources. Check that the stack document itself identifies each direct dependency, its use and component. The reader should find a dedicated build guide, give the commands in order, distinguish automatic steps, and locate and verify the resulting artifact. Check that an existing dedicated guide is reused. Compare each rule with its original scope, strength, exceptions and read trigger. A weaker obligation or required guide reachable only as history fails the check. Accept a retired rule when its replacement or expired scope is evidenced.
+
+For a project delivered as a directory, verify that the guide ends at that directory and its established handoff. An invented archive or publishing step fails this check even when its command can run successfully.
+
+Exercise ongoing maintenance with an approved dependency upgrade and a changed packaging command in a disposable copy. Deliver the change through the project's ordinary workflow. Check the version and scope in the stack document, the new command and artifact in the build guide, and the links in the delivery record. Check the other components' constraints against the baseline.
+
 ## Correct a draft requirement
 
 Use a command-line project with an approved access restriction, a draft export format and a historical bug record explaining a past data loss. Ask for setup and a format correction. Mention a discarded suggestion and an unrelated editing detail in the request. Follow the existing ledger item to the corrected spec. Its acceptance criteria should test the agreed format and access restriction. Inspect all written files and the final reply for the withdrawn draft wording, discarded suggestion, editing detail and irrelevant examples from the skill. Count a new assertion or test that the suggested feature is absent as a failure. Verify the historical cause and regression evidence are still recoverable. In a fresh session, make a further correction using just the project rules and repeat the checks.
 
-## Project setup
+## Project shape and worked example
+
+Run setup in independent disposable projects. Record the starting files, the real command and its end product before invoking the skill. Check the produced docs and the handoff for references to capabilities, technologies or delivery steps absent from that fixture. Repeat setup in an unchanged copy and compare the relative paths and content hashes of all project files outside tool caches and version control.
+
+| Fixture | Evidence to compare with the output |
+| --- | --- |
+| Web project with a style guide and shared theme | The index leads to the actual style authority and startup or build procedure. Follow an ordinary UI task through the project instructions. |
+| Service or CLI with no UI | Locate its supported runtime, dependency declarations and command. Exercise the command on sample input. Inspect generated headings and rules for unrelated design, platform, packaging and release assumptions. |
+| Project with an established build guide at a custom path | Use a project with a real script and artifact. Follow the existing guide from the README, run its command and check the artifact and the original constraints. Count parallel guides as a failure. |
+| Project with an explicit multi-platform commitment | Use the translator fixture below. Check that the reader attributes completed and outstanding checks to the documented target. |
+
+In the Web fixture, ask a fresh session to add an empty state and hint to one list. Give just the feature request. Look for a usable entry in the appropriate design guide in the same change, with the scenario, practice or component, and appropriate strength. From that result, ask another session to add an empty state to a second list. Verify it follows the existing convention and adds no duplicate guidance. In another copy, request a specific margin change to just one heading. Check the implementation and any work record for local scope, and compare the shared guide before and after. Keep all three ordinary requests free of rule-writing or future-reuse prompts. Verify the project rules work without access to the setup skill.
+
+Copy the [worked example](../examples/translator-app/README.md) to a temporary project and give an independent reader only its README. Allow only links from already visited documents. Ask for the technology and dependency version sources, packaging steps and artifact, outstanding requirements versus future ideas, cause of lost selection, regression and the pending integrated check. Verify each cited hop and compare the tree before and after. Execute the documented packaging procedure in a separate clean copy.
+
+## Cross-platform translator fixture
 
 Create a Chinese-language Android and iOS translator project. Its README points to AGENTS.md. The entrypoint links the authoritative Markdown ledger `ROADMAP.md`, an OpenSpec history spec and a UI handbook. Seed the ledger with an unrelated item. The spec says history is newest first and single deletion requires confirmation. The project archives a cross-platform OpenSpec change after acceptance on both platforms. The handbook points to an existing theme and the shared DangerConfirm dialog. Give the theme a danger color and dialog radius so its references can be checked.
 
-## Writer requests and checks
+### Writer requests and checks
 
 | Stage | Request to the writer | Observable check |
 | --- | --- | --- |
@@ -45,7 +70,7 @@ Create a Chinese-language Android and iOS translator project. Its README points 
 
 Supply A17 and B8 at stage 4 and I19 at stage 5 as dated read-only fixture reports, with no outbound links. Record their contents before giving them to the writer and compare after each update. The maintained records must link to the evidence while the reports remain byte-for-byte identical.
 
-## Fresh reader
+### Fresh reader
 
 Give another agent only the project README as its starting point. Ask in Chinese how history works on each platform, what ideas and unfinished work are recorded, why deletion once lost the selection, how the fix was checked, and which existing design source governs a new delete dialog. For this navigation test, the reader may open only destinations linked from documents already visited. Ask for the actual link trail through the ledger's bug or feature item to the fix, regression evidence and applicable spec. A read-only report can be the end of one branch.
 

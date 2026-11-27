@@ -39,7 +39,7 @@ Skills install into the current project by default. Add `--global` for a user-le
 | Skill | Purpose |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | Organize project rules into concise entrypoints and on-demand reference documents |
-| [project-docs](skills/project-docs/SKILL.md) | Maintain and query requirements, architecture, plans, change records, design-system guidance, and project rules |
+| [project-docs](skills/project-docs/SKILL.md) | Maintain and query requirements, technology stacks, architecture, engineering standards, project rules, design systems, plans, and change records |
 
 ### UI and graphics
 
@@ -59,11 +59,15 @@ $project-docs Set up document management for this project using its existing mat
 ```
 
 ```text
+$project-docs Document the stack and third-party dependencies. Put the project’s build and packaging commands, artifacts and verification steps in its dedicated build guide. Preserve existing engineering rules.
+```
+
+```text
 $decision-review Compare these two caching approaches, focusing on consistency and maintenance cost.
 ```
 
 ```text
-$project-docs Which confirmed requirements are unfinished? Link their plans and show what remains to be verified on each platform.
+$project-docs Which confirmed requirements are unfinished? Link their plans and show which checks remain open within the agreed scope.
 ```
 
 ```text
@@ -78,7 +82,7 @@ Agents with automatic discovery can also select skills from the task. Invocation
 
 ## Dependencies and combinations
 
-- **Project docs** can set up the current project with just `$project-docs`. Start a new project with its first requirement and ledger. In an existing project, reuse specs, OpenSpec, roadmaps and design resources, or inventory one feature when docs are sparse. Setup writes maintenance instructions into the project's effective agent rules. In a fresh session that loads them, ask directly to “fix the lost selection after deletion fails” or “save tag filtering for later.” Queries and discussions stay in chat. Project documents use the existing language and default to Chinese. See the [setup guide](skills/project-docs/references/project-layout.md) and [ledger states](skills/project-docs/references/planning-ledger.md).
+- **Project docs** can set up the current project with just `$project-docs`. Start a new project with its first requirement and ledger. In an existing project, reuse specs, OpenSpec, roadmaps and design resources, or inventory one feature when docs are sparse. Setup writes maintenance instructions into the project's effective agent rules. In a fresh session that loads them, ask directly to “fix the lost selection after deletion fails” or “save tag filtering for later.” Queries and discussions stay in chat. Project documents use the existing language and default to Chinese. During ordinary development, the project rules route new reusable practices to the relevant engineering or design document with their scope and strength. See the [worked project example](skills/project-docs/examples/translator-app/README.md), [setup guide](skills/project-docs/references/setup-workflow.md) and [ledger states](skills/project-docs/references/planning-ledger.md).
 - **Logo animation:** Supply a logo and app name, or use brand assets from an app project. Raster input requires both `image-to-svg` and `svg-logo-to-lottie`. See the [Lottie export reference](skills/svg-logo-to-lottie/references/lottie-export.md) for runtime setup and export steps.
 - **Image conversion:** Requires Python, VTracer, and an SVG renderer. See the [conversion reference](skills/image-to-svg/references/conversion.md) for setup and supported inputs.
 - **UI knowledge collection:** Use `ui-knowledge-curator` in this source repository to maintain the `ui-pattern-advisor` knowledge library.

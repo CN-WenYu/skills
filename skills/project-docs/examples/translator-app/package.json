@@ -1,0 +1,15 @@
+{
+  "name": "translator-history",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "files": ["AGENTS.md", "docs", "src", "test", "npm-shrinkwrap.json"],
+  "scripts": {
+    "test": "node --test test/history.test.mjs",
+    "prepack": "npm test"
+  },
+  "dependencies": {
+    "modern-normalize": "^3.0.0"
+  }
+}

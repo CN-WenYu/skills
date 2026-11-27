@@ -1,49 +1,19 @@
-# Project layout and ownership
+# Document responsibilities and default locations
 
-## Locate the effective project rules
+Use this map when assigning or finding a document. Keep an existing handbook, spec system or tracker in its established role. The Markdown paths below are defaults for gaps. Create a page when there is material to maintain. Link each authoritative source from the project index with a short read trigger.
 
-Identify the project root, current working directory and rule files the active agent loads. In Codex, trace the chain from the project root to the working directory. In each directory a nonempty `AGENTS.override.md` takes precedence over `AGENTS.md`, followed by configured fallback names. Check any nearer scoped instructions that affect this task. Put shared maintenance rules in the effective project-wide entrypoint or link from it to the project's existing shared guidance. Keep module-specific rules local.
-
-Use the host's project entrypoint when one needs creating (normally `AGENTS.md` for Codex). When several agent tools already have project entrypoints, route each applicable entrypoint to the same maintained guidance using its supported link or include convention. Preserve unrelated instructions. Limit setup writes to this project. If an effective override is personal or outside the writable project scope, identify the missing route and report which launch context it affects.
-
-## Decide what to inventory
-
-Read the README and docs index and look for unlinked specs, trackers, release notes, active and archived plans, themes and component guidance. Choose the depth from the materials and the user's task. The user can start with a bare invocation.
-
-- **New project.** Establish a minimal rules entrypoint and a place to track planning. Capture any confirmed first feature and its known acceptance criteria. Add architecture, design and history documents as decisions accumulate.
-- **Established code, sparse docs.** Publish a short overview of identifiable capabilities from observable entrypoints (screens, commands or APIs). If a module was named or is under active maintenance, trace that slice through its implementation, tests and delivery records. Cite sources and state the boundaries of the inventory. If no module was specified, deliver the overview at that depth. Code can support an observation about implementation. Tests, executed acceptance checks and release evidence each support different claims. Preserve an old plan as historical intent until decisions establish its current standing.
-- **Established documentation.** Identify which source owns effective behavior, status, active work, historical decisions and shared design. For conflicting claims, compare platform, version, later decisions and acceptance evidence. Record the supported conclusion or the specific uncertainty with its sources. Ask the user only if the remaining uncertainty changes the current decision.
-
-## Default document locations
-
-For a new Markdown project, these are default homes. Introduce a document or directory when there is content for it. Make the ledger discoverable when establishing planning.
-
-| Task | Default home | What belongs there |
+| Reader question and applicability | Authority and default home | When to update and how to check it |
 | --- | --- | --- |
-| Locate authoritative documents | `docs/README.md` | A short task-to-source index with read triggers. |
-| Look up ideas, unfinished work or deliveries | `docs/planning/index.md` | Stable item identities, status and links to details and evidence. Expand a substantial item under `docs/planning/items/`. |
-| Understand a feature | `docs/requirements/` | Observable behavior, business limits, acceptance and consequential failures, linked to the relevant flow. |
-| Trace how a feature works | `docs/architecture/` | A system overview with module responsibilities and interfaces. Expand relevant flows with entrypoints, state ownership, data boundaries and recovery. Describe shared flows once and link consumers. |
-| Resume or investigate a change | `docs/changes/` | Searchable plans and results grouped by change. Reuse existing Issue, PR and OpenSpec records. |
-| Apply or change a UI convention | `docs/design-system/` | Links to the project's color, radius, typography, spacing, component and interaction-state sources. Explain which semantic token or component applies, where it is defined and any approved platform exception. |
-| Apply a lasting constraint | `docs/rules/` or the closest scoped project instructions | Local rules and when they apply. The main agent entrypoint holds the common rules and short read triggers. |
+| Where do I start, and what does the project do? Applies at setup. | Project README describes the purpose and capabilities. `docs/README.md` can route readers by task when multiple sources exist. The effective agent entrypoint carries daily maintenance instructions. | When a capability or route changes, start at the entrypoint and follow the affected link as a new maintainer. |
+| What behavior is agreed for a feature? Use when behavior or acceptance is known. | Effective feature specs, default `docs/requirements/`. Give observable outcomes, restrictions and consequential failures. Label approved targets and observed implementation with their evidence. | Update on a product decision at the project's normal spec-sync point. A reader can identify each acceptance condition and any known delivery gap. |
+| How does a capability work? Use for established boundaries and flows. | `docs/architecture/` or the existing architecture overview. Trace entrypoints, modules, state ownership, interfaces, data flow and recovery to implementation or decisions. Link a shared flow from its consumers. | Update when ownership, interfaces or failure handling change. Trace one affected path through to its outcome. |
+| Which technologies and dependencies does this project use? Use once choices exist. | Technology Stack, default `docs/technology-stack.md` or an existing named section. Include direct third-party dependencies with purpose, scope and version sources. | Reconcile adoptions, upgrades and removals against the relevant manifests, lockfiles, actual use and support policy. |
+| How do I build, package and verify the deliverable? Use for an established procedure. | Dedicated build guide, default `docs/build.md`. Scripts, configuration and CI establish commands and outputs. | On a prerequisite, command, target or artifact change, trace the procedure from a clean start to its documented handoff. |
+| Which UI building blocks apply here? Use for projects with a user interface and established design sources. | The maintained design library, theme and usage guidance, or `docs/design-system/`. Link semantic colors, typography, radius, spacing, components and interaction states to their definitions. | Update when shared design choices or their use change. Check that an ordinary UI task can locate the component, tokens and applicable exceptions. |
+| Which engineering rules govern this change? Use for lasting project or module conventions. | Effective project instructions for common obligations, with triggers linking to scoped rules such as `docs/rules/`. Preserve the source decision and whether a practice is required or recommended. | On an adopted or revised convention, verify scope, strength and reachability from the relevant working directory. |
+| Which ideas or requirements are open? Use when establishing planning. | Authoritative tracker or `docs/planning/index.md`. Keep one current status per ID. Expand a substantial item under `docs/planning/items/`. | Update at intake, scope changes and acceptance. Follow the entry to the remaining work and dated evidence. |
+| What was planned, changed or fixed, and why? Use for each independently acceptable outcome. | Existing issue, PR, OpenSpec change or `docs/changes/`. Keep the original goal, decisions and results discoverable by symptom or ID. | At planning and delivery, link back to the effective spec and forward to results or follow-up items. |
+| How do we verify behavior, and what actually passed? Use for an established test procedure or checks performed. | Put repeatable checks in the existing test guide or suite. Keep actual results in the relevant change, CI run or acceptance report. | Update instructions when the method changes. Record the scope, outcome and gaps for each execution used as acceptance evidence. |
+| How is a running system operated or recovered? Use for an actual operational responsibility. | Existing runbook or `docs/operations/`. Link the owning service, deployment procedure, observations and recovery steps to their sources. | Update when the operating procedure changes. Verify instructions against the maintained configuration or an observed run. |
 
-For UI work, link the design library, theme and usage guidance that the project uses. Keep token values in the theme and document which shared component and interaction states apply.
-
-## Establish daily maintenance in the project
-
-Adapt the five workflows below to the project's terminology and sources. Merge equivalent rules. Give each rule a trigger, an action and a route a fresh session can follow from the project instructions alone. Route project-wide feature work and bug fixes through the index to the affected feature. Scope direct module links to work on that module. Use working links and describe future record locations in plain text until they exist.
-
-| Ordinary request | Behavior the project's instructions must convey |
-| --- | --- |
-| Save an idea for later | Look up the intent in the authoritative ledger, reuse its ID or register one candidate. |
-| Add or change a feature | Read the effective spec and active plan. Write the agreed behavior and acceptance for each delivery scope in the project's workflow. Put consequential decision history in its change record. Consult the relevant architecture or design source when shared behavior changes. |
-| Fix a bug | Check the expected behavior. Record the symptom, cause, impact, fix and regression result in a searchable change record linked from the ledger or feature item. Scope each diagnosis and verification claim to the implementation and checks that support it. |
-| Discuss or plan first | Keep the discussion in chat. If the user also requests a specific write, carry it out within the stated scope and answer any accompanying question. Honor explicit read-only requests. |
-| Ask what's unfinished | Read the authoritative ledger, separate candidates from confirmed work, and link plans and evidence for pending, failed or blocked slices. Mark an item complete only when passing evidence covers the agreed scope. |
-
-Include a delivery rule that applies to both feature changes and bug fixes. When implementation alters a lasting contract, update the relevant feature spec, architecture decision, shared design guidance or scoped rule at the project's normal synchronization point. Link the change record to the updated source.
-
-Include this distinction in the project's feature-change rule. Write the approved behavior, its explicit restrictions and its acceptance criteria. Omit never-adopted suggestions from the spec, acceptance criteria and delivery reply, including statements or checks asserting their absence. Keep consequential changes to earlier commitments in the change record.
-
-Walk the effective instruction chain from the intended launch directory and verify the routes. When the inventory, five behaviors and relevant routes already cover the request, report the existing setup as complete. Only edit to address an identified gap or a requested change. Tell the user where the project rules landed, where to look up requirements and progress, which scope was inspected and any consequential unanswered question.
+Use the [technical guide](technical-docs.md) for stack and build contents, the [planning ledger](planning-ledger.md) for status, [change records](change-records.md) for plans and results, and [shared conventions](shared-conventions.md) when a development task establishes a reusable practice.

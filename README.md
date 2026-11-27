@@ -39,7 +39,7 @@ npx skills@latest add CN-WenYu/skills --skill ui-pattern-advisor --agent codex
 | 技能 | 用途 |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | 整理项目规则，建立简洁入口与按需读取的专题说明 |
-| [project-docs](skills/project-docs/SKILL.md) | 维护和查询需求、架构、计划、变更记录、设计系统与项目规则 |
+| [project-docs](skills/project-docs/SKILL.md) | 维护和查询需求、技术栈与架构、工程规范与项目规则、设计系统、计划与变更记录 |
 
 ### UI 与图形
 
@@ -59,11 +59,15 @@ $project-docs 帮这个项目建立文档管理，沿用已有资料。
 ```
 
 ```text
+$project-docs 整理技术栈和第三方依赖，把项目实际使用的构建打包命令、产物和验证方式写进独立的构建指南，保留现有工程约束。
+```
+
+```text
 $decision-review 比较这两个缓存方案，重点考虑一致性和维护成本。
 ```
 
 ```text
-$project-docs 已确认的需求还有哪些没完成？请链接对应计划，并指出各平台还差哪些验证。
+$project-docs 已确认的需求还有哪些没完成？请链接对应计划，并指出约定范围内还有哪些验收未通过。
 ```
 
 ```text
@@ -78,7 +82,7 @@ $svg-logo-to-lottie 使用项目里的 Logo 和应用名称制作启动动画，
 
 ## 依赖与组合使用
 
-- **项目文档管理**支持单独输入 `$project-docs` 接入当前项目。新项目从首个需求和台账开始；老项目沿用已有规范、OpenSpec、路线图和设计资源，文档稀少时可从一个功能开始盘点。技能将日常维护约定写入项目实际使用的代理规则。之后在读取这些规则的新会话中，可以直接说“修一下删除失败后勾选消失的问题”或“标签筛选以后再做，先记一下”。查询和纯讨论只在会话中回答。项目文档沿用已有语言，无约定时默认中文。参见[接入指引](skills/project-docs/references/project-layout.md)和[台账状态](skills/project-docs/references/planning-ledger.md)。
+- **项目文档管理**支持单独输入 `$project-docs` 接入当前项目。新项目从首个需求和台账开始；老项目沿用已有规范、OpenSpec、路线图和设计资源，文档稀少时可从一个功能开始盘点。技能将日常维护约定写入项目实际使用的代理规则。之后在读取这些规则的新会话中，可以直接说“修一下删除失败后勾选消失的问题”或“标签筛选以后再做，先记一下”。查询和纯讨论只在会话中回答。项目文档沿用已有语言，无约定时默认中文。遇到可复用的工程做法、组件或样式，新会话按项目规则把适用场景和约束强度写入对应文档。可查看[翻译项目的完整示例](skills/project-docs/examples/translator-app/README.md)、[接入指引](skills/project-docs/references/setup-workflow.md)和[台账状态](skills/project-docs/references/planning-ledger.md)。
 - **Logo 动画：**提供 Logo 与应用名称，或在应用项目中读取品牌素材。图片输入需同时安装 `image-to-svg` 和 `svg-logo-to-lottie`。运行环境与导出流程见 [Lottie 导出参考](skills/svg-logo-to-lottie/references/lottie-export.md)。
 - **图片转换：**需要 Python、VTracer 与 SVG 渲染器，环境配置和支持范围见 [转换参考](skills/image-to-svg/references/conversion.md)。
 - **UI 知识收录：**在本仓库源目录中使用 `ui-knowledge-curator`，维护 `ui-pattern-advisor` 的知识库。

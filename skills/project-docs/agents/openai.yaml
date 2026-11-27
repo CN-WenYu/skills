@@ -1,4 +1,4 @@
 interface:
   display_name: "Project Docs"
-  short_description: "Track project requirements, plans, changes, and evidence"
+  short_description: "Maintain project specs, technical guides, plans, and decisions"
   default_prompt: "Use $project-docs to set up document management for this project using its existing materials."

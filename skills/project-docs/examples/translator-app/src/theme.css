@@ -1,0 +1,16 @@
+@import "modern-normalize/modern-normalize.css";
+
+:root {
+  --feedback-error: #9d251a;
+  --feedback-space: 0.75rem;
+  --feedback-radius: 0.375rem;
+  --feedback-font: system-ui, sans-serif;
+}
+
+.action-notice {
+  color: var(--feedback-error);
+  padding: var(--feedback-space);
+  border: 1px solid currentColor;
+  border-radius: var(--feedback-radius);
+  font-family: var(--feedback-font);
+}
