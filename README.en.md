@@ -55,11 +55,11 @@ Skills install into the current project by default. Add `--global` for a user-le
 After installation, describe the task using `$skill-name` in agents that support explicit invocation. For example:
 
 ```text
-$decision-review Compare these two caching approaches, focusing on consistency and maintenance cost.
+$project-docs Set up document management for this project using its existing materials.
 ```
 
 ```text
-$project-docs Adopt this project's docs and save history tag filtering as a future idea.
+$decision-review Compare these two caching approaches, focusing on consistency and maintenance cost.
 ```
 
 ```text
@@ -78,7 +78,7 @@ Agents with automatic discovery can also select skills from the task. Invocation
 
 ## Dependencies and combinations
 
-- **Project docs** works with existing specs, trackers, OpenSpec changes, and design sources. In a Markdown project, the planning ledger links ideas and requirements to their plans and acceptance evidence. Use it to find pending work, then follow the feature spec or change record to understand current behavior or a past fix. Project documents follow the existing language and default to Chinese. See [project layout](skills/project-docs/references/project-layout.md) and [ledger states](skills/project-docs/references/planning-ledger.md).
+- **Project docs** can set up the current project with just `$project-docs`. Start a new project with its first requirement and ledger. In an existing project, reuse specs, OpenSpec, roadmaps and design resources, or inventory one feature when docs are sparse. Setup writes maintenance instructions into the project's effective agent rules. In a fresh session that loads them, ask directly to “fix the lost selection after deletion fails” or “save tag filtering for later.” Queries and discussions stay in chat. Project documents use the existing language and default to Chinese. See the [setup guide](skills/project-docs/references/project-layout.md) and [ledger states](skills/project-docs/references/planning-ledger.md).
 - **Logo animation:** Supply a logo and app name, or use brand assets from an app project. Raster input requires both `image-to-svg` and `svg-logo-to-lottie`. See the [Lottie export reference](skills/svg-logo-to-lottie/references/lottie-export.md) for runtime setup and export steps.
 - **Image conversion:** Requires Python, VTracer, and an SVG renderer. See the [conversion reference](skills/image-to-svg/references/conversion.md) for setup and supported inputs.
 - **UI knowledge collection:** Use `ui-knowledge-curator` in this source repository to maintain the `ui-pattern-advisor` knowledge library.

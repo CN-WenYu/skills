@@ -9,14 +9,16 @@ Write for a maintainer who has the project and none of the conversation. Start w
 
 ## Choose the requested operation
 
+A bare `$project-docs` or a broad request to organize this project means **set up document management in the current project**. Follow [Project layout and ownership](references/project-layout.md), check the existing setup, and write the missing project rules and routes. A named module scopes the inventory. If the user also asks to save an idea or plan, complete both in this invocation.
+
 | User intent | Action |
 | --- | --- |
-| Initialize documentation or repair its navigation | Locate the existing specs, plans, issue tracker, rules and design sources. Establish the missing routes using [Project layout and ownership](references/project-layout.md). |
+| Set up project documentation or repair its navigation | Identify which project instructions the current agent loads, inventory the project to the relevant depth and establish the five daily workflows in those instructions. |
 | Save an idea, register a requirement or synchronize a correction | Search by capability and intent. Record “save this for later” as a candidate. Apply clear decisions to the existing item and relevant spec or pending proposal. Use [Planning ledger](references/planning-ledger.md). |
 | Save an implementation plan, document a change or close a fix | Retrieve the affected requirement, active changes, interfaces and acceptance conditions. Update the change record, then reconcile the lasting decisions and evidence using [Plans and change records](references/change-records.md). |
 | Ask what works, what is left or why something changed | Answer in chat. Start with the sources below, follow their links and cite the records supporting the answer. |
 
-Keep discussion, a request to plan first, and queries in chat. A request to save the plan or retain an idea authorizes recording it. Work within the user's authorization for project files, external trackers and implementation.
+Handle each part of a combined request. For “save this idea, then show unfinished requirements,” record the candidate once and answer from the updated ledger. A standalone query, discussion or request to plan first stays in chat, including on first use. Honor an explicit read-only constraint for the scope the user gives it. Work within the user's authorization for project files, external trackers and implementation.
 
 ## Answer from the records
 
@@ -27,4 +29,6 @@ Keep discussion, a request to plan first, and queries in chat. A request to save
 
 ## After a write
 
-Update only the affected documents. Preserve valid decisions, existing scope and unrelated edits. Check that links resolve and a fresh reader can tell what was agreed, what was implemented, what was verified and what remains open. Report the changed records and any evidence gaps.
+Update only the affected records and preserve unrelated decisions and edits. State the agreed behavior and acceptance directly, including explicit access limits and failure outcomes. A suggestion dismissed before adoption creates no requirement, prohibition or acceptance test. Omit it and incidental editing details from project documents and the handoff. Record the reason for changing a previous commitment or shipped behavior when it explains an impact, a fix or a verification step.
+
+Check that links resolve and that a reader can distinguish approved scope, implementation, verification and remaining work. Report the effective change, supporting records and open work. Explain alternatives when the user asks for that comparison.

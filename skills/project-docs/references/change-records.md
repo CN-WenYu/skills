@@ -4,7 +4,7 @@
 
 Keep a searchable record for each independently acceptable addition, behavior adjustment or fix. Use the project's existing Issue, PR, plan or OpenSpec change when it contains the necessary context. Enrich the existing record within the user's authorization, or link a local supplement for facts that have no home. Search active and archived records first. Continue the same record across days and commits while the outcome stays the same.
 
-For Markdown, use the creation date, stable item ID and a topic a future reader would search for. Follow local naming conventions. For example, `docs/changes/2026/2026-11-27-B-009-keep-selection-after-delete-failure.md` is one independently verifiable fix. For a complex change, use a directory of the same form with `plan.md` and `result.md`. Distinguish separately accepted changes under one item with a platform or outcome in the topic. A shared fix can link several affected items.
+Follow the project's naming convention. The Markdown default is `YYYY-MM-DD-<item-id>-<searchable-topic>.md`. For a complex change, use a directory of the same form with `plan.md` and `result.md`. Distinguish separately accepted changes under one item with a platform or outcome in the topic. A shared fix can link several affected items.
 
 ## Plan and record implementation
 

@@ -55,11 +55,11 @@ npx skills@latest add CN-WenYu/skills --skill ui-pattern-advisor --agent codex
 安装后，在支持显式调用的代理中用 `$技能名` 描述任务。例如：
 
 ```text
-$decision-review 比较这两个缓存方案，重点考虑一致性和维护成本。
+$project-docs 帮这个项目建立文档管理，沿用已有资料。
 ```
 
 ```text
-$project-docs 沿用本项目文档初始化，把“历史记录按标签筛选”记为以后考虑的想法。
+$decision-review 比较这两个缓存方案，重点考虑一致性和维护成本。
 ```
 
 ```text
@@ -78,7 +78,7 @@ $svg-logo-to-lottie 使用项目里的 Logo 和应用名称制作启动动画，
 
 ## 依赖与组合使用
 
-- **项目文档管理**沿用已有规范、事项跟踪工具、OpenSpec 变更和设计来源。使用 Markdown 时，总台账把想法和需求关联到计划及验收依据。可以从台账查询未完成工作，从功能规范了解当前行为，从变更记录追查修复原因。项目文档沿用现有语言，无约定时默认中文。参见[文档布局](skills/project-docs/references/project-layout.md)和[台账状态](skills/project-docs/references/planning-ledger.md)。
+- **项目文档管理**支持单独输入 `$project-docs` 接入当前项目。新项目从首个需求和台账开始；老项目沿用已有规范、OpenSpec、路线图和设计资源，文档稀少时可从一个功能开始盘点。技能将日常维护约定写入项目实际使用的代理规则。之后在读取这些规则的新会话中，可以直接说“修一下删除失败后勾选消失的问题”或“标签筛选以后再做，先记一下”。查询和纯讨论只在会话中回答。项目文档沿用已有语言，无约定时默认中文。参见[接入指引](skills/project-docs/references/project-layout.md)和[台账状态](skills/project-docs/references/planning-ledger.md)。
 - **Logo 动画：**提供 Logo 与应用名称，或在应用项目中读取品牌素材。图片输入需同时安装 `image-to-svg` 和 `svg-logo-to-lottie`。运行环境与导出流程见 [Lottie 导出参考](skills/svg-logo-to-lottie/references/lottie-export.md)。
 - **图片转换：**需要 Python、VTracer 与 SVG 渲染器，环境配置和支持范围见 [转换参考](skills/image-to-svg/references/conversion.md)。
 - **UI 知识收录：**在本仓库源目录中使用 `ui-knowledge-curator`，维护 `ui-pattern-advisor` 的知识库。

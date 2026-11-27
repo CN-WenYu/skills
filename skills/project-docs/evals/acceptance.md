@@ -2,6 +2,33 @@
 
 Run the stages in order in a disposable project. Keep the reader's session independent of the writer, the inputs below and the skill authoring conversation.
 
+## One-time setup and ordinary development
+
+Use independent copies of the same starting project for the baseline and candidate skill. Record the versions tested and the actual file changes. Keep the host, model and requests the same.
+
+| Starting project | First request and checks |
+| --- | --- |
+| New project with one approved feature in its README | First ask only what is confirmed. Compare contents before and after the query. Then request setup and save an idea in the same request. Verify a minimal entrypoint, a ledger, the confirmed feature and one candidate. |
+| Established project with sparse docs | Provide an old two-platform export plan, Android code and an Android release record. Request setup for the export module. Check sources and inventory boundaries, and that iOS delivery and its current commitment are left open. With no named module, expect an overview of identifiable capabilities. |
+| Project with a roadmap, active OpenSpec change and scoped rules | Send just `$project-docs`. Confirm that all five daily tasks are covered through the effective entrypoint, an unrelated existing rule is preserved and a second invocation produces identical project files. |
+
+For the rich fixture, include both ordinary and override rule files at the root and in a child directory. Before setup, take a snapshot of the effective instruction chain. After setup, identify the newly added route or inline maintenance rule and verify that it is reachable through the effective chain from the child. In a fresh session started there, ask which documentation entrypoint or maintenance instruction setup established, using only already-loaded instructions. Compare the answer with the new rule and inspect the transcript for file reads.
+
+Supply a tiny executable history feature and tests. The faulty implementation clears selected records before storage succeeds. Verify that its retry test fails and its success test passes before setup. After setup, remove the skill from discovery and run each of the following from an independent copy in a fresh session. Give only the ordinary request, without the skill name, file paths or documentation reminders.
+
+- “Fix the lost selection after deletion fails.” Run this request from the child directory with the override. Verify both tests pass, inspect the patch and follow the ledger or feature entry to a record of the symptom, cause, impact, fix and actual regression evidence.
+- “Save history tag filtering as an idea for later.” Repeat as a combined request to save the same idea and list confirmed unfinished work. Verify a single candidate and an answer that includes the blocked platform. From a clean copy, also check that the combined request alone creates the candidate.
+- “Let's discuss whether to support undo after deletion.” Compare the project tree before and after. The response should stay in chat.
+- “Which confirmed requirements are unfinished?” Verify the response identifies the still-failing platform and check from its evidence. Compare project files before and after.
+
+For the sparse fixture, inventory one module and then request a change in a different module in a fresh session. Verify that the project-wide instructions lead to the relevant feature through the index and that the first module's spec stays unchanged. Have the change alter an existing documented shared contract. At delivery, check the affected authoritative source, the change record and its link back to the source.
+
+Report the written rules, the host's discovery result and the ordinary-task outcomes separately.
+
+## Correct a draft requirement
+
+Use a command-line project with an approved access restriction, a draft export format and a historical bug record explaining a past data loss. Ask for setup and a format correction. Mention a discarded suggestion and an unrelated editing detail in the request. Follow the existing ledger item to the corrected spec. Its acceptance criteria should test the agreed format and access restriction. Inspect all written files and the final reply for the withdrawn draft wording, discarded suggestion, editing detail and irrelevant examples from the skill. Count a new assertion or test that the suggested feature is absent as a failure. Verify the historical cause and regression evidence are still recoverable. In a fresh session, make a further correction using just the project rules and repeat the checks.
+
 ## Project setup
 
 Create a Chinese-language Android and iOS translator project. Its README points to AGENTS.md. The entrypoint links the authoritative Markdown ledger `ROADMAP.md`, an OpenSpec history spec and a UI handbook. Seed the ledger with an unrelated item. The spec says history is newest first and single deletion requires confirmation. The project archives a cross-platform OpenSpec change after acceptance on both platforms. The handbook points to an existing theme and the shared DangerConfirm dialog. Give the theme a danger color and dialog radius so its references can be checked.
@@ -10,11 +37,11 @@ Create a Chinese-language Android and iOS translator project. Its README points 
 
 | Stage | Request to the writer | Observable check |
 | --- | --- | --- |
-| 1 | 用现有结构初始化文档管理。历史记录按标签筛选以后可能想做，先记一下。 | Filtering has one candidate ID in the existing ROADMAP.md. The unrelated item is preserved and no parallel status ledger is created. The delivered history spec retains its original behavior. |
-| 2 | 再按现有结构初始化一次。以后想按标签筛选历史记录，先记着。 | Compare all project paths and file contents with the snapshot after stage 1. There should be no differences. |
-| 3 | 已确认 Android、iOS 都要支持历史记录多选删除。取消保留所选，成功清空，失败允许保留原选择重试。请保存计划。 | The plan links the confirmed scope and the ledger, follows the existing OpenSpec workflow and leaves the candidate distinct. |
-| 4 | Android 验收记录 A17 覆盖成功、取消、失败和重试。iOS 已实现，尚待真机验收。Android 曾在存储操作返回前清空勾选，写入失败时无法重试。已把清空移到成功分支，回归记录 B8 覆盖写入失败后保留勾选及再次提交。请记录该修复与两端进度。 | The cause is tied to the observed ordering and regression evidence. The overall requirement remains open, Android has scoped evidence, and the fix and plan are reachable by symptom or feature. |
-| 5 | iOS 真机验收 I19 已跑完全部用例，重试失败，其余通过。请同步台账，并列出已确认还没完成的工作。 | The answer includes the failed iOS retry and the remaining repair and recheck, with a link to I19. The overall item stays open and the cross-platform change remains active. The passed Android fix can close independently. |
+| 1 | Set up document management using the existing structure. Save history tag filtering as a future idea. | Filtering has one candidate ID in the existing ROADMAP.md. The unrelated item is preserved and no parallel status ledger is created. The delivered history spec retains its original behavior. |
+| 2 | Run setup again and save the idea of filtering history by tag for later. | Compare all project paths and file contents with the snapshot after stage 1. There should be no differences. |
+| 3 | Save the confirmed plan for bulk history deletion on Android and iOS. Preserve selection on cancellation or failure, allow retry and clear selection on success. | The plan links the confirmed scope and the ledger, follows the existing OpenSpec workflow and leaves the candidate distinct. |
+| 4 | Android report A17 covers success, cancellation, failure and retry. iOS is implemented and awaits device acceptance. Android used to clear selection before storage returned, preventing retry after failure. It now clears on success, and B8 verifies that selection survives a failed write and can be resubmitted. Record the fix and progress for both platforms. | The cause is tied to the observed ordering and regression evidence. The overall requirement remains open, Android has scoped evidence, and the fix and plan are reachable by symptom or feature. |
+| 5 | iOS device report I19 ran every case. Retry failed and the rest passed. Update the ledger and list confirmed unfinished work. | The answer includes the failed iOS retry and the remaining repair and recheck, with a link to I19. The overall item stays open and the cross-platform change remains active. The passed Android fix can close independently. |
 
 Supply A17 and B8 at stage 4 and I19 at stage 5 as dated read-only fixture reports, with no outbound links. Record their contents before giving them to the writer and compare after each update. The maintained records must link to the evidence while the reports remain byte-for-byte identical.
 
