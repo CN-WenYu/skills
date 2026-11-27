@@ -4,7 +4,7 @@
 
 [English](README.en.md) | 简体中文
 
-面向 AI 编码代理的技能集合，涵盖问题分析、项目规范、UI 交互、图形转换与 Logo 动画。每个技能围绕具体任务提供工作流和参考资料，可独立安装。
+面向 AI 编码代理的技能集合，涵盖问题分析、项目文档与规范、UI 交互、图形转换与 Logo 动画。每个技能围绕具体任务提供工作流和参考资料，可独立安装。
 
 ## 安装
 
@@ -34,12 +34,12 @@ npx skills@latest add CN-WenYu/skills --skill ui-pattern-advisor --agent codex
 | [deconstruct-examples](skills/deconstruct-examples/SKILL.md) | 拆解产品、页面、流程或代码，提炼可复用的方法 |
 | [evidence-research](skills/evidence-research/SKILL.md) | 核查事实、比较案例，形成有来源支持的结论 |
 
-### 项目规范
+### 项目文档与规范
 
 | 技能 | 用途 |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | 整理项目规则，建立简洁入口与按需读取的专题说明 |
-| [requirements-sync](skills/requirements-sync/SKILL.md) | 初始化需求维护，同步明确需求与纠正，保持需求、架构及工作记录一致 |
+| [project-docs](skills/project-docs/SKILL.md) | 维护和查询需求、架构、计划、变更记录、设计系统与项目规则 |
 
 ### UI 与图形
 
@@ -59,7 +59,11 @@ $decision-review 比较这两个缓存方案，重点考虑一致性和维护成
 ```
 
 ```text
-$requirements-sync 沿用本项目的文档结构初始化需求维护，并同步当前会话中已明确的需求与纠正。
+$project-docs 沿用本项目文档初始化，把“历史记录按标签筛选”记为以后考虑的想法。
+```
+
+```text
+$project-docs 已确认的需求还有哪些没完成？请链接对应计划，并指出各平台还差哪些验证。
 ```
 
 ```text
@@ -74,7 +78,7 @@ $svg-logo-to-lottie 使用项目里的 Logo 和应用名称制作启动动画，
 
 ## 依赖与组合使用
 
-- **需求同步：**`requirements-sync` 独立使用，复用现有需求体系与项目语言，无语言约定时默认中文。初始化后由项目入口规则引导后续同步，生效依赖代理加载并遵循规则。需求描述当前有效行为，实施进度和验证结果保存在相应工作记录。文档结构及示例见 [初始化参考](skills/requirements-sync/references/project-docs.md)。
+- **项目文档管理**沿用已有规范、事项跟踪工具、OpenSpec 变更和设计来源。使用 Markdown 时，总台账把想法和需求关联到计划及验收依据。可以从台账查询未完成工作，从功能规范了解当前行为，从变更记录追查修复原因。项目文档沿用现有语言，无约定时默认中文。参见[文档布局](skills/project-docs/references/project-layout.md)和[台账状态](skills/project-docs/references/planning-ledger.md)。
 - **Logo 动画：**提供 Logo 与应用名称，或在应用项目中读取品牌素材。图片输入需同时安装 `image-to-svg` 和 `svg-logo-to-lottie`。运行环境与导出流程见 [Lottie 导出参考](skills/svg-logo-to-lottie/references/lottie-export.md)。
 - **图片转换：**需要 Python、VTracer 与 SVG 渲染器，环境配置和支持范围见 [转换参考](skills/image-to-svg/references/conversion.md)。
 - **UI 知识收录：**在本仓库源目录中使用 `ui-knowledge-curator`，维护 `ui-pattern-advisor` 的知识库。

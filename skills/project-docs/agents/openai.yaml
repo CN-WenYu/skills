@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Docs"
+  short_description: "Track project requirements, plans, changes, and evidence"
+  default_prompt: "Use $project-docs to show this project's outstanding requirements and link each one to its plan or acceptance evidence."

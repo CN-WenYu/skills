@@ -4,7 +4,7 @@
 
 English | [简体中文](README.md)
 
-A collection of skills for AI coding agents, covering problem analysis, project rules, UI interactions, image conversion, and logo animation. Each skill provides workflows and reference material for a specific task and can be installed independently.
+A collection of skills for AI coding agents, covering problem analysis, project documentation and rules, UI interactions, image conversion, and logo animation. Each skill provides workflows and reference material for a specific task and can be installed independently.
 
 ## Installation
 
@@ -34,12 +34,12 @@ Skills install into the current project by default. Add `--global` for a user-le
 | [deconstruct-examples](skills/deconstruct-examples/SKILL.md) | Analyze products, pages, workflows, or code to extract reusable methods |
 | [evidence-research](skills/evidence-research/SKILL.md) | Verify facts and compare cases to reach evidence-supported conclusions |
 
-### Project rules
+### Project documentation and rules
 
 | Skill | Purpose |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | Organize project rules into concise entrypoints and on-demand reference documents |
-| [requirements-sync](skills/requirements-sync/SKILL.md) | Initialize requirements maintenance and align confirmed requirements and corrections with architecture and work records |
+| [project-docs](skills/project-docs/SKILL.md) | Maintain and query requirements, architecture, plans, change records, design-system guidance, and project rules |
 
 ### UI and graphics
 
@@ -59,7 +59,11 @@ $decision-review Compare these two caching approaches, focusing on consistency a
 ```
 
 ```text
-$requirements-sync Initialize requirements maintenance using this project's existing docs and synchronize the explicit requirements and corrections from our current conversation.
+$project-docs Adopt this project's docs and save history tag filtering as a future idea.
+```
+
+```text
+$project-docs Which confirmed requirements are unfinished? Link their plans and show what remains to be verified on each platform.
 ```
 
 ```text
@@ -74,7 +78,7 @@ Agents with automatic discovery can also select skills from the task. Invocation
 
 ## Dependencies and combinations
 
-- **Requirements sync:** `requirements-sync` works independently, reusing the existing requirement system and project language, defaulting to Chinese when none is established. Initialization adds project entrypoint rules that guide subsequent synchronization when agents load and follow them. Requirements describe effective behavior; implementation progress and verification results belong in the relevant work record. See the [setup reference](skills/requirements-sync/references/project-docs.md) for document structure and examples.
+- **Project docs** works with existing specs, trackers, OpenSpec changes, and design sources. In a Markdown project, the planning ledger links ideas and requirements to their plans and acceptance evidence. Use it to find pending work, then follow the feature spec or change record to understand current behavior or a past fix. Project documents follow the existing language and default to Chinese. See [project layout](skills/project-docs/references/project-layout.md) and [ledger states](skills/project-docs/references/planning-ledger.md).
 - **Logo animation:** Supply a logo and app name, or use brand assets from an app project. Raster input requires both `image-to-svg` and `svg-logo-to-lottie`. See the [Lottie export reference](skills/svg-logo-to-lottie/references/lottie-export.md) for runtime setup and export steps.
 - **Image conversion:** Requires Python, VTracer, and an SVG renderer. See the [conversion reference](skills/image-to-svg/references/conversion.md) for setup and supported inputs.
 - **UI knowledge collection:** Use `ui-knowledge-curator` in this source repository to maintain the `ui-pattern-advisor` knowledge library.

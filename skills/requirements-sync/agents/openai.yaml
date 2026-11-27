@@ -1,4 +1,0 @@
-interface:
-  display_name: "Requirements Sync"
-  short_description: "Keep conversational requirements aligned with project docs"
-  default_prompt: "Use $requirements-sync to initialize or update this project's requirements from our confirmed conversation decisions."
