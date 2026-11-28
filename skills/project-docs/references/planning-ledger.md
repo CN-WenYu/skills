@@ -2,6 +2,12 @@
 
 Use the project's existing authority for planning status, whether it is a tracker, a board or a Markdown ledger such as `ROADMAP.md`. Point the project entrypoint there. Create `docs/planning/index.md` only when the project needs a ledger and has no existing authority. Keep each item's current status in that one place and link to the dated evidence supporting it.
 
+## Reconcile existing planning sources
+
+During setup, check feature specs, proposals, architecture notes and delivery records for explicit future scope, pending decisions and partially accepted work. Compare each finding with later decisions, the tracker and delivery evidence. Reuse the matching item or register the supported intent and link its source. Keep a pending design choice with its owner and link it from the relevant item or the planning index as an open question. A proposal alone establishes neither an agreed commitment nor a delivery.
+
+Where an external tracker owns status, link its existing items or views. If relevant records are inaccessible or you can only read the tracker, expose the missing coverage through a source link or report the gap. For project-wide queries, use these routes before concluding that a category is empty. Keep read-only queries in chat.
+
 ## Register or update an item
 
 1. Search the ledger, tracker and linked items for the same feature and intent, including deferred and superseded entries. Reuse the existing ID for clarifications, corrections and partial deliveries. Check for collisions before adding a new ID. Use existing issue numbers or the project's identifier format. Simple local defaults are `R-001` for a requirement and `B-001` for a bug.

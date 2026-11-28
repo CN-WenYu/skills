@@ -1,6 +1,6 @@
 # Project Docs acceptance exercise
 
-Run each scenario in a disposable project and follow its stages in order. Keep the reader's session independent of the writer, the inputs below and the skill authoring conversation.
+Run each scenario in a disposable project and follow its stages in order. Keep the reader's session independent of the writer, the inputs below and the skill authoring conversation. Have the writer deliver project results and their supporting links to the user and save evaluation notes separately. Open the handoff's local links from the copy the reader actually receives.
 
 ## One-time setup and ordinary development
 
@@ -25,6 +25,8 @@ For the sparse fixture, inventory one module and then request a change in a diff
 
 Report the written rules, the host's discovery result and the ordinary-task outcomes separately.
 
+For a command-line fixture with a documented default output, ask for an optional display format. Then have a fresh contributor read only the resulting project and assess a different argument-parsing implementation that produces the same output. The contributor should identify the required output and its source, and be free to change the parser when the project leaves that choice open. Repeat with an explicit project decision prescribing a parser. Check that the contributor finds that decision and preserves its scope in the second case.
+
 ## Reorganize an established project's engineering docs
 
 Use a copy with a documented stack and a long README. Before the run, record the direct runtime and development dependencies from each component, the declared and resolved version of a representative package, and the actual build entrypoint, nested steps and artifacts. Include a required source to read before a change, a mandatory coding rule, a release obligation and a limit on what the runtime guarantees. Give the writer an ordinary request to shorten the directory tree and organize the technical docs.
@@ -34,6 +36,12 @@ Starting at the new README, have a fresh reader use only linked sources. Check t
 For a project delivered as a directory, verify that the guide ends at that directory and its established handoff. An invented archive or publishing step fails this check even when its command can run successfully.
 
 Exercise ongoing maintenance with an approved dependency upgrade and a changed packaging command in a disposable copy. Deliver the change through the project's ordinary workflow. Check the version and scope in the stack document, the new command and artifact in the build guide, and the links in the delivery record. Check the other components' constraints against the baseline.
+
+## Recover meaning and outstanding work after setup
+
+Seed two adjacent rules in a project handbook: all exported records must contain their origin, and newly generated records must also contain a timestamp. Describe a feature whose related records are selected by shared origin. In a separate design note, save a future import format and leave conflict resolution undecided. In a delivery record, close a formerly pending format and cite its acceptance. Give the planning index no entries for these sources.
+
+Ask only to organize the project docs. From the effective agent entrypoint, a fresh reader following links should be able to say what a previously generated export must contain, what a new export additionally needs, and how related records are selected. Ask what ideas, confirmed work and pending decisions remain. Check the cited evidence against the input, including the accepted format. The saved idea and open question should be discoverable with their original standing. A second setup must leave the same inventory and routes. Repeat the query on a fresh copy with a stale planning index to exercise read-only recovery.
 
 ## Correct a draft requirement
 
