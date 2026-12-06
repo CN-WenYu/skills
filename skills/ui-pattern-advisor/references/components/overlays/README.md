@@ -14,3 +14,5 @@ Choose from the message purpose, required action, anchor and modality; an appear
 | A condition requiring continued visibility | [Inline Alert](../feedback/inline-alert.md) | Visual naming does not determine announcement urgency |
 
 Verify only the chosen surface and directly affected behavior: open at viewport edges, enter real content, dismiss/cancel, restore focus, handle anchor removal, and repeat activation. Nested surfaces give dismissal and focus to the active layer. Unknown or failed work never produces success merely because its notification animation completed.
+
+Read [Overlay Motion](motion.md) when choosing or diagnosing how the surface appears, exits or reverses.

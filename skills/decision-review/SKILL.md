@@ -13,7 +13,7 @@ Use this skill when two or more viable options have meaningful effects on cost, 
 2. Choose two or three complementary perspectives that fit the decision, such as user value, engineering maintainability, and delivery or operational risk. Do not invent expert personas for ceremony.
 3. Steelman every option: its strongest benefit, applicable conditions, largest risk, and hardest-to-answer objection.
 4. Identify the real disagreement and the decisive variables without presenting preferences as facts.
-5. If the decision depends on a testable hypothesis, design a low-cost, reversible, time-bounded minimal experiment. State the investment, observation metric, continuation condition, stop condition, and uncertainty it will resolve.
+5. If the decision depends on a testable hypothesis, design a low-cost, reversible, time-bounded experiment. State what uncertainty it resolves and what it costs. Name the current baseline, the change being tested, the conditions to hold comparable, the outcome metric and any side-effect metric that could reverse the recommendation. Set continuation and stop conditions before observing the result. For noisy outcomes, use repeats or paired cases when practical and treat differences within observed baseline variation as inconclusive. If changes must be tested together, limit the conclusion to the combination.
 
 ## Output
 

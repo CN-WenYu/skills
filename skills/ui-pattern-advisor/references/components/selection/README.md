@@ -21,6 +21,8 @@ Use [Expanding Tag Selection](expanding-tag-selection.md) only when selection ex
 | Date range | Define locale/calendar, time-zone and inclusive/exclusive endpoints; validate disabled dates and partial input | Leap day, year boundary, cancellation and draft ranges do not commit unintended dates |
 | Cascade | Bind children to stable parent identity; invalidate dependent selections when the parent changes, and expose loading/empty/error | Switching parent rejects old child results and leaves a recoverable valid path |
 | Multi-tag picker | Store unique selected IDs, reflow labels and retain keyboard removal/focus | Duplicate selection, long tags and removing the last item preserve the correct value |
-| Mega menu | Use grouped destination/action semantics and an anchored [overlay](../overlays/README.md), with touch/key access | Moving into the panel does not dismiss it; narrow layouts keep real destinations reachable |
+| Mega menu | Use grouped destination/action semantics and an anchored [overlay](../overlays/README.md), with touch/key access. Consider [Menu Aim](../../interactions/navigation/menu-aim.md) if pointer travel crosses sibling triggers | Moving into the panel does not dismiss it; narrow layouts keep real destinations reachable |
 
 A [Segmented Control](segmented-control.md) is suitable for a small visible set of mutually exclusive values or views. [Command Palette](../commands/command-palette.md) adds searchable real commands and parameter collection. Neither is a reason to redefine every dropdown as a new canonical component.
+
+Read [Coordinated Filters](coordinated-filters.md) when several controls update the same results.

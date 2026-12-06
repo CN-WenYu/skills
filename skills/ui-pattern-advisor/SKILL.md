@@ -1,6 +1,6 @@
 ---
 name: ui-pattern-advisor
-description: Identify, explain, disambiguate, and recommend UI components, interaction patterns, animations, and motion effects from known terms, screenshots, recordings, vague descriptions, design tasks, or UI implementation context. Use this skill whenever the user asks what a UI pattern is called, what it does, which component or interaction fits a workflow, or how motion should support a state change, even when no professional term is provided. Do not use it for purely mechanical styling edits or when the component and behavior are already fully specified.
+description: Identify, explain, and recommend UI components, interaction patterns, and motion from terms, screenshots, recordings, or behavior. Use when choosing a pattern or diagnosing how visual hierarchy, grouping, or feedback affects a user task. Purely mechanical styling edits need no pattern advice.
 ---
 
 # UI Pattern Advisor
@@ -11,7 +11,7 @@ Use the bundled knowledge base to turn UI intent into precise language and defen
 
 When a repository or design is available, inspect its existing components, design tokens, navigation conventions, accessibility behavior, and platform before recommending anything. Explicit requirements and established product patterns take precedence over the bundled reference library.
 
-Treat screenshots and recordings as visual evidence only. They can reveal appearance and behavior, but not the exact source class, framework component, or implementation technique.
+A screenshot shows appearance in one state. A recording can reveal transitions and visible responses. Confirm the source class, framework component or implementation technique in the code when it matters.
 
 ## Choose One Mode
 
@@ -40,6 +40,10 @@ Use when the user is designing or implementing UI but has not selected a compone
 5. accessibility, reduced-motion, keyboard, pointer, and performance constraints.
 
 Recommend one primary pattern. Include alternatives only when a real ambiguity remains. "No animation" is the correct recommendation when motion has no functional purpose or would slow a frequent action.
+
+### Diagnose
+
+When a screen is hard to scan or use, identify the expected next action and compare it with what the screen actually emphasizes or allows. Locate the issue in a concrete state and use the [scenario index](references/foundations/scenarios.md) to find the applicable checks. For visual heuristics, state what the observation establishes and check reading order, control semantics, or the full task path when those are in question.
 
 ## Read References On Demand
 

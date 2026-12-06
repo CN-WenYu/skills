@@ -9,6 +9,10 @@ Use this router when the task is described in ordinary language. Read one matchi
 | Explain an icon, report a result, warn or ask for confirmation | [Overlays and notifications](../components/overlays/README.md) | Description/status/alert/decision, anchor and modality |
 | Peer views, grouped pages, steps or page numbers | [Navigation selection](../components/navigation/README.md) | Panel, value, route, hierarchy, sequence or bounded query |
 | Menu feels vague, search options or choose dates/tags | [Selection controls](../components/selection/README.md) | Commands versus stored values, query identity and dependencies |
+| Hovering toward a submenu switches to a sibling before the pointer arrives | [Menu Aim](../interactions/navigation/menu-aim.md) | Panel placement, bounded pointer intent and independent keyboard/touch activation |
+| Changing one filter blocks other changes, or chart selections and results disagree | [Coordinated filters](../components/selection/coordinated-filters.md) | Draft versus applied values, request identity and query scope |
+| A menu or dialog appears from the wrong place, jumps on reversal or feels slow | [Overlay motion](../components/overlays/motion.md) | Anchor, timing, cancellation, focus and reduced motion |
+| Unclear visual priority, crowded conversation, jumping counters, inconsistent corners or unreadable translucency | [Visual hierarchy and grouping](visual-hierarchy-and-grouping.md) | Intended reading order, perceptual grouping, typography and legibility |
 | Expand details, a tree, sidebar, card or morphing container | [Disclosure and continuity](../components/disclosure/README.md) | Availability and focus before geometry or visual variants |
 | Drag, reorder, resize, adjust a slider or drop files | [Direct manipulation](../interactions/direct-manipulation/README.md) | Coordinate space, valid commit, cancellation and scroll arbitration |
 | Drag selects a region or edits nodes/connections | [Editable canvas](../interactions/canvas/README.md) | World/view transforms, stable objects, group/edge state and recoverable layout |

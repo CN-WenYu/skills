@@ -55,4 +55,4 @@ A select stores a chosen value; a menu performs a command even when an item disp
 
 ## Related patterns
 
-[Select](select.md) and [Combobox](combobox.md).
+[Select](select.md), [Combobox](combobox.md), and [Menu Aim](../../interactions/navigation/menu-aim.md) for pointer travel into nested hover menus.

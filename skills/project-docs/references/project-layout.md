@@ -17,3 +17,9 @@ Use this map when assigning or finding a document. Keep an existing handbook, sp
 | How is a running system operated or recovered? Use for an actual operational responsibility. | Existing runbook or `docs/operations/`. Link the owning service, deployment procedure, observations and recovery steps to their sources. | Update when the operating procedure changes. Verify instructions against the maintained configuration or an observed run. |
 
 Use the [technical guide](technical-docs.md) for stack and build contents, the [planning ledger](planning-ledger.md) for status, [change records](change-records.md) for plans and results, and [shared conventions](shared-conventions.md) when a development task establishes a reusable practice.
+
+## Write Checkable Feature Acceptance
+
+In the authoritative feature spec, describe each consequential outcome with its starting condition or input, the action or trigger, and the observable result. Cover failure, retry, cancellation, permissions, or existing data when the change affects those paths. State explicit constraints where they govern the outcome. For a timing or quality target, include the measurement setup and threshold agreed for that target.
+
+Link the relevant automated check or give the brief manual setup and observation needed to verify the outcome. Keep actual pass, fail and pending results in the linked change record. Match detail to the scope of the behavior change and reuse the project's existing spec format. See the [history deletion example](../examples/translator-app/docs/requirements/history.md).

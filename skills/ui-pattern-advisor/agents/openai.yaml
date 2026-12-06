@@ -1,4 +1,4 @@
 interface:
   display_name: "UI Pattern Advisor"
-  short_description: "Identify and choose UI components, interactions, and motion"
-  default_prompt: "Use $ui-pattern-advisor to identify or recommend the right UI pattern for this interface."
+  short_description: "Identify UI patterns and diagnose usability issues"
+  default_prompt: "Use $ui-pattern-advisor to identify the pattern or diagnose what makes this interface hard to use."

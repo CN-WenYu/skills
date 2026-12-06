@@ -19,6 +19,8 @@ A bare `$project-docs` or a broad request to organize this project means **set u
 | Save an implementation plan, document a change or close a fix | Retrieve the affected requirement, active changes, interfaces and acceptance conditions. Update the change record, then reconcile the lasting decisions and evidence using [Plans and change records](references/change-records.md). |
 | Ask what works, what is left or why something changed | Answer in chat. Start with the sources below, follow their links and cite the records supporting the answer. |
 
+When writing or updating an agreed feature spec, use [checkable feature acceptance](references/project-layout.md#write-checkable-feature-acceptance) for the affected outcomes.
+
 Handle each part of a combined request. For “save this idea, then show unfinished requirements,” record the candidate once and answer from the updated ledger. A standalone query, discussion or request to plan first stays in chat, including on first use. Honor an explicit read-only constraint for the scope the user gives it. Work within the user's authorization for project files, external trackers and implementation.
 
 ## Answer from the records

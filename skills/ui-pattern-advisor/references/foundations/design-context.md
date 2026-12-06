@@ -29,4 +29,8 @@ Local table/code/timeline scrolling may be valid; not all overflow should be for
 
 Report location/state, observed evidence, effect on the main task, smallest useful change and a way to recheck it. Separate functional/content defects from hierarchy recommendations and taste. Do not manufacture findings or equate an unfamiliar aesthetic with an error. Preserve accepted assets, copy, behavior and unrelated regions; compare the same content on the same entry/detail/return path after changes.
 
+For visual refinement, capture the affected state at comparable widths, themes and content before and after. Record which action or information should be easier to find. Inspect competing accents, badges or repeated containers for the attention they consume. Keep expressive treatments where they support the content or brand. If the task path and visual priority already work, report that finding. For a requested restyle, compare key links, controls and form behavior as well as appearance.
+
+Use [Visual Hierarchy and Grouping](visual-hierarchy-and-grouping.md) when diagnosing visual emphasis, message spacing, text rhythm or surface treatments.
+
 Read-only advice remains read-only. Implementation and verification follow the current user/project authorization; available browser/device tools do not grant consent. Report static review, builds, local tests, browser interaction, synthesized input and physical-device/visual evidence separately. Screenshots show appearance, not a completed gesture; viewport simulation is not Safari or native-device evidence. Preserve recoverable changes and revert only the requested task's differences.

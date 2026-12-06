@@ -1,4 +1,4 @@
 interface:
   display_name: "Two-Layer Explanation"
-  short_description: "Explain concepts intuitively and technically"
-  default_prompt: "Use $learn-clearly to explain the following concept:"
+  short_description: "Understand concepts and practice applying them"
+  default_prompt: "Use $learn-clearly to explain this concept and help me test my understanding."
