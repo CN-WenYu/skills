@@ -22,23 +22,26 @@ Inspect manifests, resolved dependencies, build scripts and delivery configurati
 
 Use the [document responsibilities](project-layout.md) to match each reader question to an existing authority or choose a home for a genuine gap. Before shortening a source, identify what each affected capability does, which inputs or relationships determine its result, and which obligations apply to which cases. Trace these facts, technology choices, direct dependencies and guarantees to their destinations. Treat obligations with different subjects, scopes or triggers individually, even when they fit in one sentence. An existing rule stays in force until a superseding decision or evidence establishes a change in scope.
 
+For a project with an existing or confirmed graphical UI, establish the [DESIGN.md entrypoint](design-system.md) during setup. Add its read trigger to the effective project instructions and route it from the documentation index when there is one.
+
 ## 4. Write the records and establish daily maintenance
 
 Keep high-frequency obligations in the effective project rules. Give each applicable topic in the [document map](project-layout.md) a route from those rules with a task-specific read trigger and an actual destination. A linked task index can serve several topics. Link it from the README or usual starting point as well. Follow the [technical documentation guide](technical-docs.md) for the stack, engineering standards and dedicated build guide.
 
-Adapt the five workflows below to the project's terminology and sources. Merge equivalent rules. Give each rule a trigger, an action and a route a fresh session can follow from the project instructions alone. Route project-wide feature work and bug fixes through the index to the affected feature. Scope direct module links to work on that module. Use working links and describe future record locations in plain text until they exist.
+Adapt the applicable workflows below to the project's terminology and sources. Merge equivalent rules. Give each rule a trigger, an action and a route a fresh session can follow from the project instructions alone. Route project-wide feature work and bug fixes through the index to the affected feature. Scope direct module links to work on that module. Use working links and describe future record locations in plain text until they exist.
 
 | Ordinary request | Behavior the project's instructions must convey |
 | --- | --- |
 | Save an idea for later | Look up the intent in the authoritative ledger, reuse its ID or register one candidate. |
 | Add or change a feature | Read the effective spec and active plan. Write the agreed behavior and acceptance for each delivery scope in the project's workflow. Put consequential decision history in its change record. Consult the relevant architecture or design source when shared behavior changes. |
 | Fix a bug | Check the expected behavior. Record the symptom, cause, impact, fix and regression result in a searchable change record linked from the ledger or feature item. Scope each diagnosis and verification claim to the implementation and checks that support it. |
+| Change the graphical UI | Read the project's `DESIGN.md` and follow the relevant source links for the screen, component or interaction. Update the owning design source when an approved shared choice changes. |
 | Discuss or plan first | Keep the discussion in chat. If the user also requests a specific write, carry it out within the stated scope and answer any accompanying question. Honor explicit read-only requests. |
 | Ask what's unfinished | Start at the ledger, follow the linked planning sources and consult relevant feature records if coverage is uncertain. Distinguish candidates, confirmed work and pending decisions. Link evidence for pending, failed or blocked slices. Mark an item complete only when passing evidence covers the agreed scope. |
 
 Include a delivery rule for features and fixes. Keep the stack inventory in sync with adopted technologies and added, removed or upgraded direct dependencies. Changes to build commands, prerequisites or artifacts update the dedicated build guide. Update affected engineering standards, feature specs, architecture decisions and shared design guidance at the project's normal synchronization point. Link the change record to the updated source.
 
-Include this distinction in the project's feature-change rule. Write the approved behavior, its explicit restrictions and its acceptance criteria. Omit never-adopted suggestions from the spec, acceptance criteria and delivery reply, including statements or checks asserting their absence. Keep consequential changes to earlier commitments in the change record.
+Include this distinction in the project's feature-change rule. Write the approved behavior, its explicit restrictions and its acceptance criteria. Omit never-adopted suggestions from the spec, shared design records, acceptance criteria and delivery reply, including statements or checks asserting their absence. Keep consequential changes to earlier commitments in the change record.
 
 Put a self-contained rule in the effective project instructions, using the project's language and linking its actual destinations. Adapt this wording from [Shared conventions](shared-conventions.md):
 

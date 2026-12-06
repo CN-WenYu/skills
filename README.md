@@ -39,7 +39,7 @@ npx skills@latest add CN-WenYu/skills --skill ui-pattern-advisor --agent codex
 | 技能 | 用途 |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | 整理项目规则，建立简洁入口与按需读取的专题说明 |
-| [project-docs](skills/project-docs/SKILL.md) | 维护和查询需求、技术栈与架构、工程规范与项目规则、设计系统、计划与变更记录 |
+| [project-docs](skills/project-docs/SKILL.md) | 维护和查询需求、技术栈与架构、工程规范与项目规则、设计系统、计划与变更记录。为 UI 项目建立 [DESIGN.md](skills/project-docs/references/design-system.md) |
 
 ### UI 与图形
 

@@ -6,6 +6,7 @@ Start with [Build and Packaging](docs/build.md) to run the checks and produce th
 
 ```text
 AGENTS.md
+DESIGN.md
 docs/
   README.md
   technology-stack.md

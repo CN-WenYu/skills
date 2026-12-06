@@ -39,7 +39,7 @@ Skills install into the current project by default. Add `--global` for a user-le
 | Skill | Purpose |
 | --- | --- |
 | [project-rules-progressive-disclosure](skills/project-rules-progressive-disclosure/SKILL.md) | Organize project rules into concise entrypoints and on-demand reference documents |
-| [project-docs](skills/project-docs/SKILL.md) | Maintain and query requirements, technology stacks, architecture, engineering standards, project rules, design systems, plans, and change records |
+| [project-docs](skills/project-docs/SKILL.md) | Maintain and query requirements, technology stacks, architecture, engineering standards, project rules, design systems, plans, and change records. Set up [DESIGN.md](skills/project-docs/references/design-system.md) for UI projects |
 
 ### UI and graphics
 
