@@ -26,3 +26,7 @@ Optically align icons with text while keeping the full action targets. When comp
 | Text on a translucent surface becomes difficult to read | Use a platform material or stable backing color with sufficient contrast. Use highlights and shadows where they clarify layer boundaries | Evaluate the lightest and darkest realistic backgrounds, disabled and focused controls, and an opaque treatment for reduced transparency or missing support |
 
 For shadows and subtle boundaries, check whether users can still see control edges, focus, and state in high-contrast modes. Measure animated blur or other expensive effects in the intended environment when they appear to affect interaction. See [Design Context](design-context.md) for comparable review evidence.
+
+## Image-led card collections
+
+Align the primary image, name or mark and supporting description across cards. Keep important titles on a layer that stays legible under crop, parallax or slow zoom, and use a stable backing or static treatment where contrast varies. Check narrow layouts and long text. Preserve selection, link targets and readable labels when the art changes.

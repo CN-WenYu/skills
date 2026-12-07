@@ -41,6 +41,8 @@ Stable, diffed, transitioning, completed, and interrupted states; compute semant
 
 Crossfade of changed tokens, vertical digit roll, replacement slide, highlight fade, and character morph where typography supports it.
 
+Inline word replacements can move matched glyphs while neighboring text reflows. Measure both text layouts and preserve a single readable sentence. Word length and font changes must leave the final text intact.
+
 ## Platform notes
 
 Text measurement, shaping, localization, and animation APIs differ; preserve native text rendering and use snapshots only when semantics remain available separately.

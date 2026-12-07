@@ -10,3 +10,7 @@ Read the actual submit, status/push, result-storage and state-management paths. 
 | Only some units failed | [Partial Retry](partial-retry.md) | Successful valid units remain; retries do not duplicate charged/side-effecting work |
 
 Choose [loading presentation](../../components/feedback/loading/README.md) after establishing the contract. Stopping a spinner is not confirmed cancellation. A network timeout may leave an unknown business outcome. Polling/retries require bounded attempts or elapsed-time/stop conditions and an allowed operation contract; these references never authorize production costs or repeated submission.
+
+## Animated stages and confirmations
+
+Map staged feedback to real service stages or explicitly present indeterminate waiting. A staged particle sequence, blur or confirmation glow follows the actual outcome. A timed completion or disappearing spinner cannot establish that a transfer or another operation succeeded. Keep partial results independently usable and display an explicit unknown state when confirmation is delayed.

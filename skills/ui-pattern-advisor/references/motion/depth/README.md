@@ -12,3 +12,7 @@ These descriptive arrangements share a browsing contract. Keep stable card IDs a
 | Wave grid | Related cards respond with a propagated phase while their reading state can settle | Column or item-count changes preserve identity; stopping input leaves readable still content |
 
 [Layered Parallax](layered-parallax.md) adds relative depth movement, not new navigation semantics. A transform-based 2.5D layout cannot reveal unknown back surfaces; true geometry/camera/material needs must be established before claiming full 3D. Content remains accessible independently of perspective.
+
+## Browsing and detail variants
+
+A ring, curved deck, hanging row, tunnel or shelf can expose one focused item through turn, lift, pull or flip. Preserve a direct list or grid for navigation, including recovery destinations on an error page. Keep the active card identifiable when peers blur or turn away. Make labels and detail actions available through focus and touch, and retain selection across ring-to-grid changes. In media browsing, a pulled cover previews an item and an explicit player owns actual playback.

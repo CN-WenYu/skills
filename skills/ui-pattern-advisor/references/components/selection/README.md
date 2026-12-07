@@ -16,6 +16,9 @@ Use [Expanding Tag Selection](expanding-tag-selection.md) only when selection ex
 | Need | Contract | Check |
 | --- | --- | --- |
 | Grouped options | Retain one selection model and stable option IDs; group headings are not selectable values | Same-name options in different groups and disabled options remain distinct |
+| Status picker or animated selected chip | Persist the actual selected value. Moving an indicator or a chosen chip follows that value | Verify keyboard selection, dismissal and failed persistence |
+| Searchable symbol grid | Preserve option identities, labels and keyboard order. A folded edge can frame scrolling | Check clipped edge items, empty results and touch selection |
+| Illustrative two-state switch | Keep a named on/off control and derive the decorative scene from the committed state | Keyboard, touch and reduced motion reach the same state |
 | Search selection / typeahead | Choose Combobox versus Autocomplete from value constraints, respect IME composition, and isolate old search responses | Fast input, empty/error results and candidate confirmation do not commit an old option |
 | Split action button | Give the primary action and menu trigger separate names and activation boundaries | The arrow opens choices without submitting; the primary part does not accidentally open the menu |
 | Date range | Define locale/calendar, time-zone and inclusive/exclusive endpoints; validate disabled dates and partial input | Leap day, year boundary, cancellation and draft ranges do not commit unintended dates |

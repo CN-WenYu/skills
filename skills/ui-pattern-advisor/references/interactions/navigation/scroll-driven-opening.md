@@ -41,6 +41,8 @@ Closed, entering, opening, open, settling, and released states; derive normalize
 
 Hinged product opening, cover removal, unfolding panel, interface reveal from a device, and reduced-motion static open state.
 
+For a scroll-driven build demonstration, keep the finished page readable in the document. Draw simulated cursors and guides in a separate layer aligned to the text and block geometry. Derive build and dismantle targets from section position. Reverse from partial progress. Provide pause or replay when the scene continues moving independently. A scroll-driven particle reveal uses the same readable content path while its visual mask disperses and reconstructs.
+
 ## Platform notes
 
 Web implementations often use a pinned section; native scroll containers may use equivalent scroll-linked progress. Preserve native scrolling and release pinning when the section narrative ends.

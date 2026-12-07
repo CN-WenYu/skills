@@ -41,6 +41,8 @@ Idle, dragging, armed, cancelled, committed, removed, and undo states; do not mu
 
 Shallow arc, target-directed arc, straight reduced-motion exit, and confirmation-before-removal.
 
+A particle dissolve can replace the card's exit trajectory. Keep the same deletion, failed persistence and undo behavior. Clear the effect if the item returns.
+
 ## Platform notes
 
 Follow platform conventions for swipe actions, confirmation, and undo rather than making the curved exit the only deletion mechanism.

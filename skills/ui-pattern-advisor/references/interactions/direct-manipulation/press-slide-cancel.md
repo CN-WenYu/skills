@@ -41,6 +41,8 @@ Idle, pressed inside, moved outside, re-entered, committed, and cancelled states
 
 Strict bounds, expanded cancellation boundary, re-entry allowed, and slide toward an explicit cancel target.
 
+A timed hold can preview a reveal through a filling or burning mask. Early release cancels the preview before the threshold. Any real consequential action follows its own confirmation and result, and has an equivalent control.
+
 ## Platform notes
 
 Prefer native control tracking semantics when they already provide cancellation; custom gestures must arbitrate with scrolling and pointer capture.

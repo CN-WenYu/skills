@@ -15,6 +15,8 @@ A screenshot shows appearance in one state. A recording can reveal transitions a
 
 ## Choose One Mode
 
+Use the requested outcome to choose a mode. Explain, identify, compare, recommend, or diagnose using this skill. Explicit requests to maintain the knowledge library belong to its curation workflow.
+
 ### Explain
 
 Use when the user supplies a known term. Read [references/catalog.md](references/catalog.md), then the matching knowledge card and relevant platform note. Return:
@@ -27,7 +29,7 @@ Use when the user supplies a known term. Read [references/catalog.md](references
 
 ### Reverse Lookup
 
-Use when the user supplies an image, recording, code behavior, or approximate language. Search aliases, tags, recognition cues, and related patterns in the catalog and likely cards. Return the best match first, followed by no more than two alternatives when the evidence is ambiguous. Explain which visible or described cues support each candidate and state what additional observation would distinguish them.
+Use when the user supplies an image, recording, code behavior, or approximate language. Start with the action and the result it changes. Use the scenario index, then check recognition cues in the closest cards. Use material and motion words to choose a variant within the matching behavior. Return the best match first and name the observation that would distinguish any plausible alternative.
 
 ### Recommend
 
@@ -39,7 +41,7 @@ Use when the user is designing or implementing UI but has not selected a compone
 4. whether motion adds feedback, spatial continuity, state clarity, or explanation;
 5. accessibility, reduced-motion, keyboard, pointer, and performance constraints.
 
-Recommend one primary pattern. Include alternatives only when a real ambiguity remains. "No animation" is the correct recommendation when motion has no functional purpose or would slow a frequent action.
+Recommend one primary pattern and give a condition that would change the choice. Use a direct state change when movement has no functional purpose or would slow a frequent action.
 
 ### Diagnose
 

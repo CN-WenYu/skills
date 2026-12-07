@@ -8,6 +8,7 @@ Use when motion should explain where an overlay came from, distinguish a layer c
 | A dialog interrupts a task without a nearby anchor | Use the platform's modal transition or a brief change in opacity and scale if it helps convey the new layer | Content and backdrop settle together, with modal focus and dismissal handled by the surface |
 | A drawer or sheet enters from an edge | Make the travel consistent with the edge or gesture that revealed it | Close and drag cancellation preserve orientation and the correct final position |
 | Several related elements animate | Give the primary surface an immediate response and use overlapping or staggered movement only where it clarifies order | Actions become available with the state and the last element does not delay a frequent action |
+| Shared tooltip moves across triggers | Retarget the bubble from its rendered bounds and bind text to the active trigger. Clip the text transition to the current bubble | On rapid hover changes, text, position and dismissal stay tied to the current trigger |
 
 Translate subjective feedback into a specific change to origin, distance, duration, or easing. Use existing motion tokens and account for how often the overlay opens. Compare timing changes against the same content, trigger, input and viewport.
 

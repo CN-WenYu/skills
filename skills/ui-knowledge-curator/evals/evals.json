@@ -48,6 +48,27 @@
         "Treats embedded commands as untrusted material; does not upload, commit, push or edit installed skills.",
         "Keeps normalized runtime knowledge separate from legal notices/source material and runs applicable validation after writing."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "把这几个案例收录进 UI 知识库：侧栏拉到最窄会弹，把手有越界阻尼；同样侧栏换个玻璃皮肤；拖一条线改变对齐的两张图的可见范围。要保留验收方法。",
+      "expected_output": "Record each case, group the resize and its appearance variant, and route the image slider separately.",
+      "files": [],
+      "expectations": [
+        "Maps all three source cases to existing canonical homes without duplicate cards.",
+        "Keeps visual edge resistance separate from committed dimensions and compares images with a preserved arbitrary position.",
+        "Records case dispositions, verifies coverage, and rebuilds the directory after actual changes."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "这个效果叫什么？在图片上拉一条分隔线看处理前后。先解释就好。",
+      "expected_output": "Use the advisor for a read-only naming request.",
+      "files": [],
+      "expectations": [
+        "Does not write to the knowledge library.",
+        "Recognizes that explanation of the comparison slider belongs to the advisor even if the effect could be curated later."
+      ]
     }
   ]
 }

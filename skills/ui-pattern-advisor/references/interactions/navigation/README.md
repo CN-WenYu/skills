@@ -13,3 +13,7 @@ Choose a scroll-linked pattern from the content relationship and the user's read
 Use one primary scroll-linked narrative per section. Keep text and semantic reading order independent of visual pinning, derive progress from measured section bounds, and make reverse scrolling reconstruct the same states in reverse.
 
 Choose [navigation controls](../../components/navigation/README.md) for destinations and panels before selecting a presentation. Use [continuous layouts](continuous-layouts.md) for sticky summaries, linked titles, nonmodal inspectors, calendar entry, primary actions and cover-only paging. Read [cinematic and room navigation](experiential-navigation.md) only for an explicitly exploratory surface; it keeps real links and source/return context independent of scene effects.
+
+## Current chapter indicators
+
+Derive the current chapter from the reading position and use ordinary anchors for direct navigation. A marker can move along a decorative path while the text label and active state track the same chapter. Define ties when two sections intersect the viewport. Resize, reversed scroll and interrupted smooth jumps should settle on the correct chapter.

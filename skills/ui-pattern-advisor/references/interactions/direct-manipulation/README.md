@@ -7,9 +7,23 @@ Model the operation first, then choose axis arbitration, snapping, and decorativ
 | Drag and drop | Store the original position and pointer offset, identify valid targets, capture or track the active pointer, and commit only a valid drop | Outside release, invalid target and cancellation preserve the original data; repeated drops do not duplicate it |
 | [Drag-to-Reorder](drag-to-reorder.md) | Stable item IDs and a prospective insertion gap; support varying heights, autoscroll and failed persistence recovery | Cross multiple items, reverse, cancel and fail saving without losing or duplicating items |
 | Slider drag | Map the actual track bounds to min/max/step; clamp values in the domain and preserve the thumb offset | Negative values, endpoints, different steps, resizing and keyboard changes agree |
-| Resize drag | Define each handle's active axes and opposite anchor, min/max bounds and any aspect lock | Passing a limit never flips the object; text reflows rather than stretching |
+| [Resize drag](#elastic-resize-feedback) | Define each handle's active axes and opposite anchor, min/max bounds and any aspect lock | Passing a limit never flips the object; text reflows rather than stretching |
 | Marquee selection | Specify containment versus intersection, replace versus add/toggle, and selection identity | Reverse direction and zoom/scroll offsets still select the intended objects |
 | Drag to upload | Offer file input, validate permitted type/size/count, and track real per-file upload/result states | Invalid files, mixed success, cancellation and repeated drops remain understandable |
+
+## Elastic Resize Feedback
+
+For a bounded split pane, drawer, or sidebar, keep the previewed layout size and any eventual commit within the legal range. If elastic feedback clarifies the limit, apply diminishing resistance to a visual edge or handle after the limit is reached. Within bounds the resize tracks input directly. On release, commit a legal size and settle the visual edge from its current position. On cancellation, restore the starting size clamped to the current bounds.
+
+Check both limits, releasing outside, reversing back into range, and grabbing the handle again while the edge is settling. Verify that cancellation restores a legal size when the container shrinks during a drag. Offer keyboard resizing from a focusable handle, with its current value and bounds exposed. Under reduced motion, show the clamped size directly and preserve the same resize and cancellation behavior.
+
+An elastic handle may become prominent on proximity or focus, then bend in the drag direction. Keep its hit area and focus indication available before it animates. Use the bounded size for layout, keyboard values and persistence. Let only the visual handle or edge extend past the boundary.
+
+## Upload And Constrained Drag Feedback
+
+An attachment tile can fill or assemble with known upload progress. Distinguish uploading, confirmed, failed, cancellation requested and removed. Drive the tile from those states. An aborted local request can require reconciliation before the attachment is safe to retry.
+
+For a tethered object, define the pivot, maximum reach and whether release triggers an action. Return or detach from the current visible position and expose the result through a reachable control.
 
 ## Gesture Support
 

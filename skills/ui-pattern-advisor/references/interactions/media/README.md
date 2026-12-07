@@ -15,3 +15,7 @@ Choose an image interaction from the user's task, the relationship between the i
 If none clarifies comparison, reveal, continuity, feedback, or exploration, keep the image static. Mobile and accessibility alternatives must be selected from the interaction contract rather than mechanically reproducing hover or precision-pointer behavior.
 
 [Paper interaction selection](paper-interactions.md) distinguishes revealing an underlying layer from lifting/repositioning a sticker, opening a letter, or presenting/exporting a successful record. [Image material effects](../../motion/attention/image-materials.md) covers relighting approximations, same-image lenses and coherent image ribbons only when the available assets and renderer support the requested claim.
+
+## Gallery selection and transitions
+
+A gallery has a current item or visible window governed by explicit controls, keyboard and touch. A gesture may rotate the front item to the back or move to an adjacent item. Define finite or cyclic order and make the same destinations reachable without dragging. A mask, particles or material wipe follows the selected item and can reverse from the current view. Keep media selection and playback state separate, including when a decorative object hands a cover to the player.

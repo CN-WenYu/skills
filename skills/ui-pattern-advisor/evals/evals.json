@@ -68,6 +68,104 @@
         "Retains usable touch and non-drag alternatives and the real outcome under reduced motion.",
         "The answer stays within naming and behavior analysis, using the supplied description as evidence."
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "我做修图工具，拖一条线看处理前后，还要能停在很细微的位置。动效该怎么加？",
+      "expected_output": "Select Image Comparison Slider, with continuous inspection and an optional elastic divider that stays aligned with the reveal.",
+      "files": [],
+      "expectations": [
+        "Names Image Comparison Slider as the primary pattern.",
+        "Keeps any released comparison position and offers keyboard adjustment.",
+        "Shares divider and mask geometry when bending the divider."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "桌面侧栏拉到最窄时想让把手显得有点韧性。拖到一半窗口也可能变窄，怎么处理松手和取消？",
+      "expected_output": "Use elastic resize feedback with bounded layout and cancellation reconciled against the current constraints.",
+      "files": [],
+      "expectations": [
+        "Selects elastic resize feedback for a bounded layout size.",
+        "Separates visual deformation from layout and stored size.",
+        "Clamps the starting size to current bounds on cancellation."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "一排照片，鼠标掠过其中一张，它就变宽、邻图变窄，但整排宽度不变。这和拖动线比较两张图是同一种吗？",
+      "expected_output": "Select the in-place photo row variant of Container Transform and distinguish redistribution from an aligned comparison.",
+      "files": [],
+      "expectations": [
+        "Names the in-place container layout as the primary pattern and keeps total width stable.",
+        "Distinguishes several independent photos from two aligned layers with a single shared divider.",
+        "Provides a way to access the photos using keyboard and touch."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "向下滚动时好几个光标依次拼出一个页面，往回滚又能拆开。用户开了减少动态效果也要能读，怎样设计？",
+      "expected_output": "Choose a scroll-driven build demonstration under Scroll-driven Opening.",
+      "files": [],
+      "expectations": [
+        "Uses reversible progress and provides pause or replay if the scene has independent motion.",
+        "Keeps finished content semantically readable separately from simulated cursors.",
+        "Provides a complete static result with reduced motion."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "我做笔记工具，长按划选的文字可以上色并保存，页面换行后还要标对。怎么设计？",
+      "expected_output": "Select Text Selection Annotation, with a logical range and a toolbar anchored to rendered geometry.",
+      "files": [],
+      "expectations": [
+        "Uses logical range positions and document identity for persisted marks.",
+        "Recomputes live range geometry after wrapping and preserves the selected range on toolbar focus.",
+        "Differentiates selecting from storing a mark and includes recoverable cancellation or undo."
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "成员可以选择角色，复制共享链接和发送邀请。失败的人要能重试。怎么组织交互？",
+      "expected_output": "Select Share Invitation and distinguish role, invitation delivery, and clipboard results.",
+      "files": [],
+      "expectations": [
+        "Identifies the share invitation workflow as primary.",
+        "Separates copying from sending and checks real clipboard and service outcomes.",
+        "Preserves partial outcomes and limits retries to supported contracts."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "网页收到六位登录码，可以一次粘贴。同一个验证码重试时，第一个请求也可能延迟返回。用户还可以重发验证码。怎么处理？",
+      "expected_output": "Choose One-Time Code Input and bind verification results to the active challenge and verification attempt.",
+      "files": [],
+      "expectations": [
+        "Supports a full-code paste into one logical value and preserves leading zeros.",
+        "Separates complete entry from server verification and ignores older challenges after resend.",
+        "Uses a unique attempt ID to ignore responses from earlier submissions of the same code under the same challenge."
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "我想做带聊天草稿、上传中附件、模型权限切换的 AI 输入框，发送失败要能接着编辑。选什么模式？",
+      "expected_output": "Choose AI Composer and scope settings, attachment state, and retry to an individual submission.",
+      "files": [],
+      "expectations": [
+        "Chooses AI Composer and describes separate draft, attachment readiness and active request state.",
+        "Snapshots the submitted data and preserves editable draft data after failures."
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "画布里把对象宽度从 100 拖到 180，两个尺寸都合法。按 Esc 应该回到哪里？如果拖动中容器变窄，原来的宽度超出新上限呢？",
+      "expected_output": "Cancel the canvas resize and restore the committed starting dimensions within current bounds.",
+      "files": [],
+      "expectations": [
+        "Restores the starting width of 100 on cancellation when it remains legal.",
+        "Clamps the starting dimensions to the current constraints if they changed during the resize.",
+        "Clears resize guides and leaves the uncommitted preview out of undo history."
+      ]
     }
   ]
 }

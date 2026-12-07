@@ -6,6 +6,10 @@ Use this router when the task is described in ordinary language. Read one matchi
 | --- | --- | --- |
 | Waiting, no reliable percentage, a submit button spins | [Loading feedback](../components/feedback/loading/README.md) | Existing usable content, measurable progress and local versus page-wide scope |
 | Long task, partial results, late responses or failed items | [Task feedback](../interactions/tasks/README.md) | Real stages, usable results, task identity, cancellation confirmation and bounded recovery |
+| Paste a short sign-in code, handle a rejected code or request another | [One-Time Code Input](../components/input/one-time-code-input.md) | One editable code, challenge identity, verified result and resend recovery |
+| Compose an AI message with attachments, model settings or tool access | [AI Composer](../components/input/ai-composer.md) | Inputs and settings for the next message, active request state and draft recovery |
+| Invite recipients, select their role or copy a resource link | [Share Invitation](../interactions/sharing/share-invitation.md) | Resource and scope, distinct invite/copy outcomes and per-recipient recovery |
+| Select text, then save a highlight or comment on that range | [Text Selection Annotation](../interactions/editing/text-selection-annotation.md) | Logical range, toolbar placement, committed annotation and undo |
 | Explain an icon, report a result, warn or ask for confirmation | [Overlays and notifications](../components/overlays/README.md) | Description/status/alert/decision, anchor and modality |
 | Peer views, grouped pages, steps or page numbers | [Navigation selection](../components/navigation/README.md) | Panel, value, route, hierarchy, sequence or bounded query |
 | Menu feels vague, search options or choose dates/tags | [Selection controls](../components/selection/README.md) | Commands versus stored values, query identity and dependencies |
@@ -14,14 +18,20 @@ Use this router when the task is described in ordinary language. Read one matchi
 | A menu or dialog appears from the wrong place, jumps on reversal or feels slow | [Overlay motion](../components/overlays/motion.md) | Anchor, timing, cancellation, focus and reduced motion |
 | Unclear visual priority, crowded conversation, jumping counters, inconsistent corners or unreadable translucency | [Visual hierarchy and grouping](visual-hierarchy-and-grouping.md) | Intended reading order, perceptual grouping, typography and legibility |
 | Expand details, a tree, sidebar, card or morphing container | [Disclosure and continuity](../components/disclosure/README.md) | Availability and focus before geometry or visual variants |
+| A selected card changes size, or the same cards switch between list, grid and stack | [Container Transform](../motion/transitions/container-transform.md) | Stable item identity and visual anchors, with affected neighbors included in the layout transition |
+| One photo grows while neighboring photos give it space in the same row | [Container Transform](../motion/transitions/container-transform.md) | Width is redistributed across distinct photos, with each item still reachable |
+| Dates, assignees or priority chips crowd a list row title | [Stacked Metadata Disclosure](../components/disclosure/stacked-metadata-disclosure.md) | Title priority, information needed at a glance, and keyboard/touch disclosure |
 | Drag, reorder, resize, adjust a slider or drop files | [Direct manipulation](../interactions/direct-manipulation/README.md) | Coordinate space, valid commit, cancellation and scroll arbitration |
+| A split pane or sidebar stretches when its resize handle reaches a limit | [Elastic resize feedback](../interactions/direct-manipulation/README.md#elastic-resize-feedback) | Legal layout bounds, temporary visual resistance, and release or cancellation |
 | Drag selects a region or edits nodes/connections | [Editable canvas](../interactions/canvas/README.md) | World/view transforms, stable objects, group/edge state and recoverable layout |
 | Inspect chart ranges, points, series or details | [Data visualization](../interactions/data-visualization/README.md) | Selection scope, readable data, domain and navigation context |
+| Drag a divider to compare aligned before-and-after images | [Image Comparison Slider](../components/media/image-comparison-slider.md) | Preserve intermediate positions for inspection and keep the divider aligned with the reveal |
 | Theme reveal, bulk selection, deletion or linked switch feedback | [Catalog](../catalog.md) | Use the matching existing transition/selection/action card; visual completion is not business success |
 | Magnetic, liquid, spring, collision or overscroll feedback | [Physical feedback](../motion/physics/README.md) | Input mapping, bounded response and stable settling |
 | Compare images, reveal a layer, pixel/ripple effect or pointer trail | [Image interactions](../interactions/media/README.md) | Image relationship, useful outcome and actual input methods |
 | Title entrance, scramble, writing, highlight or shrinking header | [Text motion](../motion/text/README.md) | Readability, shaping, semantic text and finite/reversible progress |
 | Product opening, horizontal chapter, exploded view or stacked cards | [Scroll/navigation interactions](../interactions/navigation/README.md) | A finite measured story, reverse progress and an ordinary reading route |
+| Cursors or guides assemble a readable page as the user scrolls | [Scroll-driven Opening](../interactions/navigation/scroll-driven-opening.md) | Partial progress can reverse, and content stays readable with the scene paused or static |
 | Fan, depth stack, cylinder, sphere, helix or wave cards | [Spatial arrangements](../motion/depth/README.md) | Exploration value, stable identity, reachability and direct-layout alternative |
 | Chips, removed tags, caret suggestions, size ruler, tilt or recording bar | [Component micro-interactions](../components/micro-interactions.md) | Real selection/edit/recording state and local feedback |
 | Card/bubble/staggered menu, dock, hover preview or badges | [Navigation variants](../components/navigation/README.md) | Retain destination/action semantics and real route/data truth |
@@ -32,6 +42,7 @@ Use this router when the task is described in ordinary language. Read one matchi
 | Cinematic portfolio or navigable room | [Experiential navigation](../interactions/navigation/experiential-navigation.md) | Direct/2.5D/3D evidence, meaningful links and return context |
 | Responsive particles, same-point morph or audio-reactive cover | [Particles](../motion/physics/particles.md) | Stable point IDs, prepared targets, actual audio and bounded rendering |
 | Relight an image, add a lens or unfold an image ribbon | [Image material effects](../motion/attention/image-materials.md) | Same-source registration, available asset information and honest approximation |
+| Bend, refract or recolor a surface, view or object without changing its purpose | [Image material effects](../motion/attention/image-materials.md) | Identify what the effect samples and preserve readability and the underlying controls |
 | Whole-surface design, reference-to-code, mobile overflow or targeted review | [Design context and review evidence](design-context.md) | Actual content, isolated defect, preserved accepted scope and comparable evidence |
 
 ## Select The Smallest Useful Combination

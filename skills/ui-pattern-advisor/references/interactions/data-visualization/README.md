@@ -15,3 +15,7 @@ Choose chart interaction from the user's task and the chart's data structure. Do
 Combine patterns only when the tasks coexist and their gestures, focus, and state do not conflict. For example, a crosshair may drive a tooltip, while brush selection may define the domain shown by a linked detail chart.
 
 Verify coordinate-to-domain mapping after zoom, reverse/empty selections, missing values and differently sampled series. Preserve the units and statistical meaning of filtered/stacked data; hiding a series must not silently change a percentage denominator. Stable datum/series IDs prevent stale detail responses or tooltip labels from crossing objects. Restore parent hierarchy/domain on drill-up, and provide alternatives for small/overlapping targets and hover-only detail.
+
+## Find a nearby series or path
+
+Resolve the nearest meaningful path within the plot or use an explicit series control when paths overlap. A moving marker represents selection. Show its accessible name, value, units and any uncertainty independently of that marker. Distinguish historical data from forecast regions. Provide a keyboard or legend route to the same path and data.

@@ -41,6 +41,8 @@ Idle, dragging, released, settling, and committed states; clamp values, define p
 
 Nearest-stop snap, one-step flick, multi-step projection, and spring or eased settling.
 
+For an illustrated effort slider, connect each rendered stop to an actual setting. Treat particles, haptics and shape changes as feedback after selecting a legal stop. Include text labels and a keyboard route for every stop.
+
 ## Platform notes
 
 Extend the platform slider only when native behavior cannot express the required discrete task and full accessibility remains intact.

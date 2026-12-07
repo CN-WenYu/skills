@@ -35,3 +35,7 @@ Check synchronization after pan/zoom/add/delete and repeated minimap navigation 
 ## Recovery
 
 Cancel temporary manipulation without committing partial document changes. Use [Undo Grouping](../editing/undo-grouping.md) for transactions and [State Snapshot](../editing/state-snapshot.md) for recoverable alternatives. Retain stable selection/focus through virtualization and show missing assets or load/save failures instead of pretending recovery succeeded.
+
+## Resize Handles
+
+Apply the same size constraints and opposite anchor in drag, keyboard steps and direct numeric input. Derive size labels, handles and guides from the current geometry. Record the committed dimensions at the start of the resize. Validate both axes before a single commit. On cancellation, restore the starting dimensions within the current constraints and clear temporary guides. Offer two dimensions as named inputs when pointer precision is insufficient.

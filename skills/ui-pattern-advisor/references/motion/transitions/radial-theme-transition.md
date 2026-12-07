@@ -41,6 +41,8 @@ Prepare the destination theme, determine the trigger center and covering radius,
 
 Circular reveal, elliptical reveal, and a reduced-motion crossfade from the same trigger action.
 
+A sliding shade, switch illustration or pixel rebuild can use the same theme state with different visual geometry. Keep the preference and accessible control value tied to the actual theme setting throughout.
+
 ## Platform notes
 
 Masking and snapshot techniques differ; theme state must change atomically even if animation is cancelled or unavailable.

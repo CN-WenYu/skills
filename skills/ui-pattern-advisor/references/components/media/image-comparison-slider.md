@@ -37,6 +37,8 @@ Avoid when images differ in crop, camera position, scale, or subject; when the c
 
 Idle, focused, dragging, positioned, and reset states; constrain the divider to the image bounds, preserve a stable frame, and keep both state labels understandable at every position.
 
+In an elastic variant, the handle follows the pointer while the two ends lag and settle. Draw the separator and reveal mask from the same geometry. For precise inspection retain any released position. A fast release can settle at an endpoint in a showcase when that behavior is clear and ordinary releases still preserve intermediate values. Under reduced motion, keep the divider straight with immediate updates.
+
 ## Variants
 
 Horizontal divider, vertical divider, tap-to-position, keyboard-stepped handle, and side-by-side reduced-motion fallback.
@@ -51,7 +53,7 @@ Expose the handle as an adjustable control with value and state labels, provide 
 
 ## Common confusions
 
-A carousel switches between separate items; an image comparison slider continuously reveals aligned portions of two corresponding images.
+A carousel switches between items. An image comparison slider reveals aligned portions of two images. An expanding photo row reallocates space between distinct images. [Container Transform](../../motion/transitions/container-transform.md) covers the layout change.
 
 ## Related patterns
 

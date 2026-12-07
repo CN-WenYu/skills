@@ -41,6 +41,8 @@ Track gesture velocity, map it to bounded deformation, smooth noisy changes, the
 
 Directional stretch, squash-and-stretch, skew by velocity, and trailing-edge lag.
 
+A dragged schedule item can stretch with velocity while the underlying drop preview remains accurate. Derive the saved time or destination from valid drop geometry and keep the visual tail separate.
+
 ## Platform notes
 
 Use the platform's gesture velocity when available; normalize thresholds for density, refresh rate, and input type.

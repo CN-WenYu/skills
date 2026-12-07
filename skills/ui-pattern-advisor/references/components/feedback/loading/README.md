@@ -16,3 +16,9 @@ Use [Button Loading](button-loading.md) for one initiating action: stable width,
 Shimmer is a visual skeleton variant, not another task state. Keep it clipped and restrained, stop immediately when content is ready, and retain static placeholders under reduced motion. Linear and circular determinate indicators use the same trustworthy progress; a ring's geometry, displayed percentage and accessible value must agree at zero, midpoint and completion. Transfer completion may precede server processing and must not falsely announce overall success.
 
 For stages, independently usable results, cancellation uncertainty and partial retries, read [Task feedback](../../../interactions/tasks/README.md) before choosing appearance.
+
+## Expressive status feedback
+
+Choose a static label or low-motion indicator when status changes frequently. Dot sequences, point fields, particle orbs and avatars can supplement actual idle, active, complete and failed states. Keep the label bound to the task and stop idle loops while hidden or under reduced motion. A dot or particle count can represent measured progress only when a trustworthy fraction is available.
+
+An audio glow can show live input level from real, permitted capture or playback. Keep listening, processing, and speaking status distinct from amplitude. Silence, denied microphone access and disconnected input have separate states. Provide readable status with the glow disabled.
