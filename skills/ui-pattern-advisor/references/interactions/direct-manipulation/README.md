@@ -19,6 +19,18 @@ Check both limits, releasing outside, reversing back into range, and grabbing th
 
 An elastic handle may become prominent on proximity or focus, then bend in the drag direction. Keep its hit area and focus indication available before it animates. Use the bounded size for layout, keyboard values and persistence. Let only the visual handle or edge extend past the boundary.
 
+## Drag to collapse and reopen
+
+For a pane that explicitly supports collapse, track the raw proposed width separately from the clamped layout. Normalize the drag direction for the pane edge and writing direction. Resize directly above the minimum. Below it, hold the minimum until the raw width passes a lower collapse threshold. Preview the collapsed state and keep tracking the same pointer even if the pane disappears.
+
+Reopen only when the raw width reaches a higher threshold, such as the usable minimum. Between thresholds, retain the previous state. This hysteresis lets a user reverse before release without flicker. Tune the gap for the actual travel available. Ensure both thresholds are reachable. Snap only the state change and let direct tracking resume without a jump.
+
+On release commit the shown state and remember the last usable width for explicit reopening. On cancellation restore the starting state within current constraints. Keep a reachable toggle and keyboard resizing, expose the real expanded state and move focus out before hiding focused content. Test jitter around each boundary, drag back without lifting, capture loss, container resize and reopening from the keyboard.
+
+## Confirm an action
+
+Choose [Slide to Confirm](slide-to-confirm.md) for deliberate directional travel or [Hold to Confirm](hold-to-confirm.md) for sustained contact. A regular [Press-slide Cancel](press-slide-cancel.md) activates on an ordinary valid release. Preserve an equivalent accessible confirmation path.
+
 ## Upload And Constrained Drag Feedback
 
 An attachment tile can fill or assemble with known upload progress. Distinguish uploading, confirmed, failed, cancellation requested and removed. Drive the tile from those states. An aborted local request can require reconciliation before the attachment is safe to retry.

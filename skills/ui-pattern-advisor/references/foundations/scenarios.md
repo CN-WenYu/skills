@@ -4,6 +4,20 @@ Use this router when the task is described in ordinary language. Read one matchi
 
 | Task or symptom | Read first | Main decision |
 | --- | --- | --- |
+| A bottom drawer fits its contents, stretches and snaps higher or lower on release | [Adaptive sheet detents](../components/overlays/sheet-detents.md) | Content determines the available heights. Position and release velocity choose a stop after scroll handoff. |
+| A sidebar should close past minimum width and reopen when dragged back | [Drag to collapse](../interactions/direct-manipulation/README.md#drag-to-collapse-and-reopen) | Different collapse and reopen thresholds, cancellation and reachable controls |
+| The return key should say Next, Search or Send, or selecting a candidate sends a message | [Keyboard and field actions](../components/input/README.md) | Field purpose, IME ownership, focus and actual submission |
+| A panel feels heavy or a title and background drift apart | [Motion specification](motion-principles.md) | Origin, input mapping, shared progress, phases and interruption |
+| A favorite updates immediately and an earlier save fails | [Optimistic Update](../interactions/tasks/optimistic-update.md) | Which pending changes can be reconciled safely |
+| Require a deliberate slide or a sustained hold to confirm | [Confirmation gestures](../interactions/direct-manipulation/README.md#confirm-an-action) | Travel or time, cancellation and the precise commit boundary |
+| Rows replay on scroll, stagger too long or jump on deletion | [List entrance and reflow](../motion/transitions/list-motion.md) | Item identity, batch delay, visible layout and undo |
+| A section fades in on entry | [Scroll Reveal](../motion/attention/scroll-reveal.md) | Finite entrance that finishes when scrolling stops |
+| A logo strip loops by itself | [Marquee](../motion/attention/marquee.md) | Continuous travel, a seamless wrap and a way to stop |
+| A pill looks uneven with equal padding, or grows into a panel | [Optical alignment](visual-hierarchy-and-grouping.md#choose-detail-treatments-by-symptom) or [Container Transform](../motion/transitions/container-transform.md) | End-cap geometry versus continuity of a changing surface |
+| A card should feel pressed, lift on hover or tilt with a moving reflection | [Component micro-interactions](../components/micro-interactions.md) | Contact point, stable hit bounds, scroll and reset |
+| A spotlight follows the pointer or a glow travels around a border | [Surface lighting](../motion/attention/image-materials.md#surface-lighting) | Local illumination, border beam or conic glow |
+| A chart cursor snaps but the rolling value lags behind | [Chart Crosshair](../interactions/data-visualization/chart-crosshair.md) | Sample identity and immediate precise values |
+| An amount should count up or roll like an odometer | [Numeric readouts](../motion/text/README.md#numeric-readouts) | Number interpolation, digit replacement and exact formatting |
 | Waiting, no reliable percentage, a submit button spins | [Loading feedback](../components/feedback/loading/README.md) | Existing usable content, measurable progress and local versus page-wide scope |
 | Long task, partial results, late responses or failed items | [Task feedback](../interactions/tasks/README.md) | Real stages, usable results, task identity, cancellation confirmation and bounded recovery |
 | Paste a short sign-in code, handle a rejected code or request another | [One-Time Code Input](../components/input/one-time-code-input.md) | One editable code, challenge identity, verified result and resend recovery |

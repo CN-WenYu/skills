@@ -17,3 +17,13 @@ Use a local mask or lens when the effect follows a pointer over an existing surf
 Use an independent image or geometry for a refractive card, character silhouette or fluid object. Keep the object identifiable while displaced and settle when input ends. An animated metal highlight, rim beam, gradient or fluted background can provide a surface accent. Keep labels and focus indication readable even in its most reflective frame. Pause decorative motion outside the view and keep a static material option.
 
 A whole-view distortion can bridge a real state change. Bind visual progress to the current destination and provide interruption and a direct readable transition. In onboarding, the effect follows the actual step state.
+
+## Surface lighting
+
+| Cue | Choose and verify |
+| --- | --- |
+| Spotlight | A pointer-following radial light brightens existing pixels. Use local coordinates and reset on exit. If it uncovers a different layer, use [Mask Reveal](../../interactions/media/mask-reveal.md). For a moving reflection see [Glare Hover](glare-hover.md). |
+| Border Beam | Clip a traveling highlight to the outline. Preserve the independent focus ring, selection and error indicators across the entire pass. |
+| Conic Glow | Rotate a gradient around the rim and optionally diffuse it behind the card. Keep the center clear. Avoid implying pending work on an idle control. |
+
+Keep light layers out of hit testing. Check simultaneous effects at real display sizes, especially animated blur. Limit repeated motion, stop offscreen and switch to a static edge or base surface when reduced motion, rendering cost or contrast calls for it.

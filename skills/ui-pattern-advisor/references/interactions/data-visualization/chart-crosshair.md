@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [crosshair-cursor, chart-cursor, guideline-cursor, 十字线]
 tags: [chart, cursor, comparison, values]
 confidence: high
-last_reviewed: 2026-09-09
+last_reviewed: 2026-12-12
 ---
 
 # Chart Crosshair
@@ -36,6 +36,8 @@ Avoid on sparse charts with direct labels, when interpolation would imply unsupp
 ## States and behavior
 
 Inactive, tracking, snapped or interpolated, pinned, and dismissed states; define how the cursor chooses values between samples and keep all readouts synchronized.
+
+For magnetic tracking, resolve the nearest eligible sample in the displayed domain. Define tie breaking, missing data and any capture or release tolerance. Use that same sample identity for the guide, highlight, tooltip and [numeric readout](../../motion/text/README.md#numeric-readouts). During fast scrubbing skip rolling animations that would show an older sample. Check reversal across a midpoint and replacement of the active series.
 
 ## Variants
 

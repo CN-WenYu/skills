@@ -10,6 +10,7 @@ Choose from the message purpose, required action, anchor and modality; an appear
 | Necessary isolated decision | [Modal Dialog](modal-dialog.md) | Background unavailable only for the real modal task |
 | Side details, navigation, or editing | [Drawer](drawer.md) | Overlay/pushing layout and modality are independent choices |
 | Bottom contextual controls | [Bottom Sheet](bottom-sheet.md) | Coordinate content scrolling, detents, sliders and keyboard |
+| A bottom panel fits content, stretches at its limits or snaps on release | [Adaptive sheet detents](sheet-detents.md) | Measured heights, scroll ownership, release velocity and dismissal policy |
 | Ordinary result confirmation | [Toast](../feedback/toast.md) | No stolen focus or disappearing critical information |
 | A condition requiring continued visibility | [Inline Alert](../feedback/inline-alert.md) | Visual naming does not determine announcement urgency |
 

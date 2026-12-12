@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [shared-element-transition, hero-image-transition, 图片连续展开]
 tags: [transition, continuity, image, navigation]
 confidence: high
-last_reviewed: 2026-09-08
+last_reviewed: 2026-12-12
 ---
 
 # Shared-element Image Expansion
@@ -36,6 +36,8 @@ Avoid when source and destination imagery differ, the element is offscreen, or n
 ## States and behavior
 
 Capture source and destination geometry, animate a shared representation, coordinate surrounding content, and support cancellation when navigation is interactive.
+
+Keep an available thumbnail while detail data resolves. On return, resolve the original item by identity in the current layout before targeting it. If it was removed, recycled or scrolled away, use ordinary navigation without waiting for a network response. On cancellation restore the visible source and discard temporary layers.
 
 ## Variants
 

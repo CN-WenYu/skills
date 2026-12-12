@@ -5,10 +5,10 @@ name_zh: 底部面板
 kind: component
 term_status: common-informal
 platforms: [ios, android, web]
-aliases: [bottom panel, 底部抽屉]
+aliases: [bottom panel, adaptive bottom sheet, snapping bottom sheet, 底部抽屉, 阻尼弹性抽屉, 自适应底部面板]
 tags: [overlay, touch, detent]
 confidence: medium
-last_reviewed: 2026-11-04
+last_reviewed: 2026-12-12
 ---
 
 # Bottom Sheet
@@ -40,6 +40,8 @@ Closed, open at a detent, dragging, settling, dismissed; arbitrate handle draggi
 ## Variants
 
 Modal sheet, nonmodal sheet, and content-height sheet.
+
+For an [adaptive sheet with elastic boundaries and velocity-based snapping](sheet-detents.md), measure content to determine useful heights. Use release position and velocity to choose among them. Coordinate the handoff to scrolling and handle a change of bounds during a gesture.
 
 ## Platform notes
 

@@ -8,6 +8,7 @@ Read the actual submit, status/push, result-storage and state-management paths. 
 | Finished units can be used separately | [Incremental Results](incremental-results.md) | One completed output is usable while others run; incomplete files stay unavailable |
 | Changing inputs lets an older response replace newer work | [Obsolete Result Isolation](obsolete-result-isolation.md) | Finish B before delayed A; B still owns results, errors and progress |
 | Only some units failed | [Partial Retry](partial-retry.md) | Successful valid units remain; retries do not duplicate charged/side-effecting work |
+| An edit appears before the server acknowledges it | [Optimistic Update](optimistic-update.md) | Reject an earlier edit after a newer intent and reconcile with the authority without losing valid changes |
 
 Choose [loading presentation](../../components/feedback/loading/README.md) after establishing the contract. Stopping a spinner is not confirmed cancellation. A network timeout may leave an unknown business outcome. Polling/retries require bounded attempts or elapsed-time/stop conditions and an allowed operation contract; these references never authorize production costs or repeated submission.
 

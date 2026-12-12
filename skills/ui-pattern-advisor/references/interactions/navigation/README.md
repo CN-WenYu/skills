@@ -4,6 +4,7 @@ Choose a scroll-linked pattern from the content relationship and the user's read
 
 | User task | Prefer | Key boundary |
 | --- | --- | --- |
+| Notice a section as it enters the viewport | [Scroll Reveal](../../motion/attention/scroll-reveal.md) | Entry starts a finite animation that can finish while scrolling is paused. |
 | Introduce one focal product by progressively opening or assembling it | [Scroll-driven Opening](scroll-driven-opening.md) | One reversible reveal should lead into readable content. |
 | Inspect a finite sequence horizontally while continuing vertical page progress | [Scroll-driven Horizontal Section](scroll-driven-horizontal-section.md) | The section must release at the real end and retain a non-scrubbed fallback. |
 | Explain the internal structure of one product or system | [Scroll-driven Exploded View](scroll-driven-exploded-view.md) | Separate parts in a deliberate order without implying a false physical model. |

@@ -19,6 +19,7 @@ Optically align icons with text while keeping the full action targets. When comp
 
 | Symptom | Try | Recheck |
 | --- | --- | --- |
+| A pill or capsule looks uneven despite equal padding | For a single-line pill with semicircular ends, try centering an end icon on the cap center, half the inner height from the logical edge. Account for empty space in the artwork. Tune the label gap against visible ink. | Check the rendered outline, stroke, asymmetric icons, long translations, text scaling and RTL. When text wraps or corners differ, reassess the shape. Area-based inset estimates cannot determine the final optical padding. |
 | A counter or comparable numeric column shifts as digits change | Use tabular figures in the metric or numeric column and confirm that the active font supports them | Try different digits, digit counts, decimals, and localized signs or separators at the actual font size |
 | A short heading leaves an awkward last line | Consider balanced wrapping when it improves the heading's reading rhythm | Compare real translation and zoom states with the ordinary wrap |
 | Nested rounded surfaces look uneven | Where circular corners should be concentric and inset evenly, derive the inner radius from the outer radius minus the inset, floored at zero | Check border, padding and rendering together. Use the established shape tokens where geometry differs |

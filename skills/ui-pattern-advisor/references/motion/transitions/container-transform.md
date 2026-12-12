@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [shared container transition, animated card resize, 容器形态转换, 卡片尺寸过渡]
 tags: [transition, identity, geometry, layout]
 confidence: medium
-last_reviewed: 2026-12-07
+last_reviewed: 2026-12-12
 ---
 
 # Container Transform
@@ -42,6 +42,10 @@ For in-place resizing, choose a stable edge or corner and coordinate the backgro
 For collection layout changes, match items by stable identity across layouts. Include neighbors whose visible positions change. When input changes the target mid-flight, continue from the currently rendered geometry and settle at the latest layout.
 
 In a fixed-width photo row, expanding one photo reallocates width to its neighbors. Keep each photo identifiable with meaningful cropping and reachable targets. If hover previews the image, support keyboard focus and explicit touch activation. Use a grid or ordinary gallery when the row is too narrow to keep legible targets.
+
+For a pill button opening a panel, measure the trigger and the placed panel in a common space. Interpolate bounds, clipping and corner radii together. Keep the label and panel content at readable sizes. Give the real panel focus and interaction according to its [overlay role](../../components/overlays/README.md). Reverse toward the current trigger if still available. Fall back to the normal close transition if it disappeared.
+
+For repeated entry, filter, delete and undo, see [List Entrance And Reflow](list-motion.md).
 
 ## Variants
 

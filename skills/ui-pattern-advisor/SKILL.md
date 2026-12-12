@@ -27,6 +27,8 @@ Use when the user supplies a known term. Read [references/catalog.md](references
 - use and avoid conditions;
 - the closest commonly confused concepts.
 
+If the term describes a treatment found only in a guide, use the [scenario index](references/foundations/scenarios.md) and give a qualified descriptive name. For combined effects, trace the rule connecting the parts and identify what would change the outcome.
+
 ### Reverse Lookup
 
 Use when the user supplies an image, recording, code behavior, or approximate language. Start with the action and the result it changes. Use the scenario index, then check recognition cues in the closest cards. Use material and motion words to choose a variant within the matching behavior. Return the best match first and name the observation that would distinguish any plausible alternative.
@@ -42,6 +44,8 @@ Use when the user is designing or implementing UI but has not selected a compone
 5. accessibility, reduced-motion, keyboard, pointer, and performance constraints.
 
 Recommend one primary pattern and give a condition that would change the choice. Use a direct state change when movement has no functional purpose or would slow a frequent action.
+
+For a request about feel or coordinated movement, use the [motion specification](references/foundations/motion-principles.md#turn-a-request-into-a-motion-specification). State the input, shared progress or data, target choice, interruption and a concrete check. Distinguish observed behavior, project values and proposed tuning.
 
 ### Diagnose
 

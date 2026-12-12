@@ -31,14 +31,25 @@ The library intentionally stores only normalized knowledge. Do not retain source
 1. Extract candidate terms, definitions, purposes, recognition cues, conditions, behavior, variants, and platform differences.
 2. Separate observable facts from author opinion and promotional naming.
 3. Classify each candidate using the schema's `kind`, `term_status`, platforms, confidence, and primary-home rules.
-4. Search the catalog and cards for canonical names, Chinese names, aliases, tags, and equivalent behavior.
-5. Merge a true duplicate into its canonical card. Add a useful alternate label as an alias rather than creating another card.
+4. Search the catalog, scenario index, guides and cards by name, Chinese terms, aliases, tags and equivalent behavior. Apply the [coverage check](#check-behavior-before-merging) to each case.
+5. Merge equivalent behavior into its canonical home. Add an alias only if the alternate name leads to the same decision. Put variant queries in a linked guide or scenario route.
 6. Create one card only when the concept can be selected, rejected, or reasoned about independently.
 7. Keep visual variants in the parent card when semantics, state model, and constraints are unchanged.
 8. Add cross-links instead of duplicating a card under multiple categories.
 9. Rebuild the catalog and validate the complete library.
 
 For multiple cases or an upstream catalog, follow [Batch Curation](references/batch-curation.md). Preserve useful state, cancellation, and failure boundaries in each canonical home.
+
+## Check Behavior Before Merging
+
+1. Separate the semantic component, user action, temporal effect, appearance, tuning values and implementation technique. Easing belongs to motion guidance. A rendering technique belongs with the behavior it helps implement. Use the existing schema.
+2. Trace the combined case from input through outcome. Identify who owns the gesture, how content or data constrains the choices, which properties share progress, what selects the target and when the operation commits. Include meaningful interruption, failure and alternative access paths.
+3. Test coverage with a discriminating example. Hold other inputs fixed and vary one condition that should change the result. Follow the existing user-facing route. Mark covered only when the linked guidance explains both outcomes and the rule connecting them. Finding each ingredient separately is insufficient.
+4. Preserve a missing rule in the closest card or a focused guide linked from the family and scenario index. Split an independently selectable behavior according to the schema. Keep a cosmetic change with its parent. Recheck the same example through the updated route.
+
+For a bottom sheet, compare a slow release and an upward flick at the same height. Then shrink the content until only one stop remains. Look for the connection between measurement, scroll handoff, release and settling. For a chart cursor with rolling digits, reverse across a sample boundary and check which value the user reads.
+
+Separate observed behavior, explicit user requirements and proposed guidance. A screenshot can show a velocity readout. Establishing a threshold needs a specification, code or observations on both sides of the boundary. Treat timings, curves, amplitudes and limits as contextual. Record unknowns in the work report and avoid filling them with invented defaults.
 
 ## Write Or Pause
 

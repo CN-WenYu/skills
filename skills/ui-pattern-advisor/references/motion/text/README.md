@@ -17,6 +17,12 @@ Use for selected headings or changed text, not entire reading surfaces by defaul
 
 For an actual data change use [Partial Text Transition](../transitions/partial-text-transition.md): unchanged spans stay stable, the last real value wins, and decorative interpolation is not data. A scramble is not encryption and a typewriter is not proof of streamed server output.
 
+## Numeric readouts
+
+Count Up interpolates a number toward a known target. An odometer rolls digit glyphs to a formatted value. Use either sparingly for an occasional metric change. Preserve the actual value for copying and accessibility. Format signs, separators, decimals and units consistently. Reserve space for digit count changes. On interruption use the latest target, cancel older runs and show the exact formatted result.
+
+During [chart inspection](../../interactions/data-visualization/chart-crosshair.md), update precise values immediately. Avoid counting through invented readings. With reduced motion show the final number directly. Check a sign change, a carry across digits and a rapid sequence of updates.
+
 ## Selection feedback
 
 Decorative marks may grow around the actual text range while selection changes. Use rendered range geometry and preserve native selection and copying. Recompute after reflow and remove decorations when the selection clears. For a persistent highlight or comment, read [Text Selection Annotation](../../interactions/editing/text-selection-annotation.md).

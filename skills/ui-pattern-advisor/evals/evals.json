@@ -166,6 +166,98 @@
         "Clamps the starting dimensions to the current constraints if they changed during the resize.",
         "Clears resize guides and leaves the uncommitted preview out of undo history."
       ]
+    },
+    {
+      "id": 16,
+      "prompt": "底部弹窗内容有时很短，有时是长列表。拉到头想有橡皮筋感，同一个高度松手和快速往上甩应该停在哪？键盘这时弹出来呢？",
+      "expected_output": "Use the adaptive Bottom Sheet guide to derive legal stops, transfer scrolling and select a destination.",
+      "files": [],
+      "expectations": [
+        "Contrasts a short fitted sheet with a bounded scrolling body and recomputes stops after keyboard changes.",
+        "Explains nearest versus directional snapping at the same release position and separates stretch from legal heights.",
+        "Covers scroll ownership, cancellation, grabbing during settling and an accessible equivalent."
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "侧栏拖到最窄先停，再拉才收起来。鼠标没松，怎么拉回来又不让它在临界点跳？",
+      "expected_output": "Use separate collapse and reopen thresholds.",
+      "files": [],
+      "expectations": [
+        "Tracks raw travel past the clamped width and keeps the previous state between thresholds.",
+        "Explains reversal before release, cancellation and an accessible way to reopen."
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "聊天框右下角显示发送，但中文选词时一按回车就发出去了。还需要能换行。",
+      "expected_output": "Separate the keyboard hint from the real submission path.",
+      "files": [],
+      "expectations": [
+        "Preserves IME candidate selection and newline input with a later deliberate send.",
+        "Checks for duplicate submission and provides a visible alternative."
+      ]
+    },
+    {
+      "id": 19,
+      "prompt": "点收藏立即变亮，接着取消收藏。前一次请求失败返回得更晚，直接把界面恢复成第一次点击前的值行吗？",
+      "expected_output": "Select Optimistic Update and reconcile by item, intent and authoritative state.",
+      "files": [],
+      "expectations": [
+        "Does not blindly restore an earlier snapshot or lose newer intent.",
+        "Explains write ordering, confirmed state and recovery from unknown outcomes."
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "用户说卡片按下去要有质感，跟手倾斜还有一道高光。怎么写成可验收的要求？",
+      "expected_output": "Specify one input mapped to bounded tilt and lighting.",
+      "files": [],
+      "expectations": [
+        "Uses stable contact coordinates and names the properties, limits and reset behavior.",
+        "Checks scroll arbitration, interruption and reduced motion without inventing universal values."
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "列表首次加载想逐条入场，滚动复用后不要重播，删除时旁边要自动补位。",
+      "expected_output": "Choose list entrance and reflow with stable identities.",
+      "files": [],
+      "expectations": [
+        "Bounds stagger delay and prevents animation state leaking across reused rows.",
+        "Handles removal, interruption and focus independently of a leaving animation."
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "操作需要滑到底松手才确认，或按住蓄满后松手确认。这两个和普通按下再滑出取消有什么区别？",
+      "expected_output": "Distinguish slide distance, hold duration and ordinary release.",
+      "files": [],
+      "expectations": [
+        "Explains the armed state, reversal or early release, and exactly one submission on valid release.",
+        "Offers an equivalent accessible path and distinguishes submission from success."
+      ]
+    },
+    {
+      "id": 23,
+      "prompt": "滚到一个区块它自己淡入，停下来也继续；下面的品牌条一直横向循环。这两个叫什么？",
+      "expected_output": "Identify Scroll Reveal and Marquee.",
+      "files": [],
+      "expectations": [
+        "Distinguishes a finite visibility trigger from scroll-driven progress.",
+        "Includes a way to stop the loop and a single readable sequence under reduced motion."
+      ]
+    },
+    {
+      "id": 24,
+      "prompt": "网页底部抽屉从摘要档上甩，pointerup 选中 520px 的详情档，紧接着收到 lostpointercapture。吸附途中键盘弹出，详情档仍在但高度变成 400px。抽屉应该怎么停？如果拖到一半就丢失捕获呢？",
+      "expected_output": "Keep the detail target after normal release and retarget to 400px from the visible height. Cancel only an interrupted drag.",
+      "files": [],
+      "expectations": [
+        "Ends active pointer tracking on pointerup and ignores the subsequent lostpointercapture.",
+        "Cancels once on unexpected capture loss during an active drag and restores the starting stop within current bounds.",
+        "Preserves the detail identity, retargets from the displayed height to 400px and prevents the obsolete 520px completion from taking effect."
+      ]
     }
   ]
 }

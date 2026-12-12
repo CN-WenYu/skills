@@ -69,6 +69,27 @@
         "Does not write to the knowledge library.",
         "Recognizes that explanation of the comparison slider belongs to the advisor even if the effect could be curated later."
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "整理这两个案例。① 底部抽屉内容少就贴合，内容多有摘要和展开两档，越界有阻尼，同一位置慢放和上甩落到不同档。画面一闪而过 91 px/s。② 同一个面板换成蓝色。库里有抽屉、阻尼、滑杆吸附，是否都覆盖了？",
+      "expected_output": "Check the combined sheet decision in the canonical guide and separate the cosmetic duplicate.",
+      "files": [],
+      "expectations": [
+        "Follows the sheet route and checks the joint behavior before declaring coverage, including a single-stop case.",
+        "Treats the displayed speed as an observation and avoids importing a slider's value semantics or creating a redundant card.",
+        "Accounts for both cases separately and adds only confirmed gaps."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "请收录这批资料。图表竖线吸附到最近点，数字像码表一样滚动，反向滑过两点时数字必须马上跟上。另一段说给卡片加 ease-out。",
+      "expected_output": "Identify sample consistency as the combined requirement and classify easing as a parameter.",
+      "files": [],
+      "expectations": [
+        "Checks chart and numeric guidance together using reversal across samples and preserves one authoritative value.",
+        "Keeps easing in contextual motion guidance and verifies the destinations of both cases."
+      ]
     }
   ]
 }
