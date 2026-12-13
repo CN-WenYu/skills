@@ -1,6 +1,6 @@
 # Scroll And Navigation Interaction Selection
 
-Choose a scroll-linked pattern from the content relationship and the user's reading task. Scroll remains the source of navigation progress; visual motion should explain structure rather than replace accessible content.
+When selecting a tab or chip moves its strip, see [Auto-Center Selected Item](auto-center-selected-item.md). For scroll-linked navigation, choose from the content relationship and the user's reading task. Scrolling drives progress and visual motion explains structure.
 
 | User task | Prefer | Key boundary |
 | --- | --- | --- |

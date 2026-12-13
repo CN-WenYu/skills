@@ -52,6 +52,7 @@ Do not edit the tables manually. Run `python3 ../ui-knowledge-curator/scripts/re
 
 | Pattern | Chinese | Aliases | Tags | Kind | Term status | Platforms | Path |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Auto-Center Selected Item](interactions/navigation/auto-center-selected-item.md) | 选中项自动居中滚动 | auto-center selected tab, scroll-to-center tab, center on selection, 选中标签自动居中, 分类标签居中滚动 | selection, scroll, tabs, chips, alignment | `interaction-pattern` | `descriptive` | ios, android, web | `interactions/navigation/auto-center-selected-item.md` |
 | [Brush Selection](interactions/data-visualization/brush-selection.md) | 图表框选 | chart-brush, range-brushing, interval-selection, 框选 | chart, selection, range, brush | `interaction-pattern` | `standard` | ios, android, web | `interactions/data-visualization/brush-selection.md` |
 | [Chart Crosshair](interactions/data-visualization/chart-crosshair.md) | 图表十字线 | crosshair-cursor, chart-cursor, guideline-cursor, 十字线 | chart, cursor, comparison, values | `interaction-pattern` | `standard` | ios, android, web | `interactions/data-visualization/chart-crosshair.md` |
 | [Chart Zoom](interactions/data-visualization/chart-zoom.md) | 图表缩放 | plot-zoom, domain-zoom, visualization-zoom, 数据域缩放 | chart, zoom, domain, navigation | `interaction-pattern` | `standard` | ios, android, web | `interactions/data-visualization/chart-zoom.md` |

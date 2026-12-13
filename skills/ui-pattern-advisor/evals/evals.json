@@ -258,6 +258,17 @@
         "Cancels once on unexpected capture loss during an active drag and restores the starting stop within current bounds.",
         "Preserves the detail identity, retargets from the displayed height to 400px and prevents the obsolete 520px completion from taking effect."
       ]
+    },
+    {
+      "id": 25,
+      "prompt": "历史页的横向分类宽度不一，点右边已经可见的标签也想让它滑到中间，首尾别留白。重绘时总先跳回开头。从详情直接进入同一分类又不想看它一路滑过来。这个交互叫什么，怎么处理？",
+      "expected_output": "Identify Auto-Center Selected Item and distinguish an in-place activation from direct entry.",
+      "files": [],
+      "expectations": [
+        "Uses measured item and viewport centers, includes the current scroll offset when using a viewport delta, and clamps both ends without adding spacers.",
+        "Preserves the current offset through redraw before smooth activation and places a deep-linked selection immediately at the first valid layout.",
+        "Keeps selection independent of manual scrolling and respects reduced motion."
+      ]
     }
   ]
 }

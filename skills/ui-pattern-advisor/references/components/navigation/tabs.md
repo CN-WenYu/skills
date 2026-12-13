@@ -8,7 +8,7 @@ platforms: [ios, android, web]
 aliases: [tab panels, 页签]
 tags: [navigation, panel, selection]
 confidence: medium
-last_reviewed: 2026-11-04
+last_reviewed: 2026-12-13
 ---
 
 # Tabs
@@ -40,6 +40,8 @@ Focused, selected, loading, available, empty, error; associate controls and pane
 ## Variants
 
 Automatic or manual activation and scrollable tab strips.
+
+Use [Auto-Center Selected Item](../../interactions/navigation/auto-center-selected-item.md) when activating a tab should bring neighboring choices into view.
 
 ## Platform notes
 

@@ -26,6 +26,7 @@ Use this router when the task is described in ordinary language. Read one matchi
 | Select text, then save a highlight or comment on that range | [Text Selection Annotation](../interactions/editing/text-selection-annotation.md) | Logical range, toolbar placement, committed annotation and undo |
 | Explain an icon, report a result, warn or ask for confirmation | [Overlays and notifications](../components/overlays/README.md) | Description/status/alert/decision, anchor and modality |
 | Peer views, grouped pages, steps or page numbers | [Navigation selection](../components/navigation/README.md) | Panel, value, route, hierarchy, sequence or bounded query |
+| Tapping a category near the edge should slide it to the middle, or a preselected tab flashes at the start | [Auto-Center Selected Item](../interactions/navigation/auto-center-selected-item.md) | Center within bounds, preserve position across redraws and place direct entries immediately |
 | Menu feels vague, search options or choose dates/tags | [Selection controls](../components/selection/README.md) | Commands versus stored values, query identity and dependencies |
 | Hovering toward a submenu switches to a sibling before the pointer arrives | [Menu Aim](../interactions/navigation/menu-aim.md) | Panel placement, bounded pointer intent and independent keyboard/touch activation |
 | Changing one filter blocks other changes, or chart selections and results disagree | [Coordinated filters](../components/selection/coordinated-filters.md) | Draft versus applied values, request identity and query scope |
